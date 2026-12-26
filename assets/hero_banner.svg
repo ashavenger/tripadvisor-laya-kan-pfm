@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Laya-KAN-PFM Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111936"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="84%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="58%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="sphereGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="rayGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas & Ambient Glows -->
+  <rect x="0" y="0" width="1280" height="340" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1280" height="340" rx="18" fill="url(#glowViolet)"/>
+  <rect x="0" y="0" width="1280" height="340" rx="18" fill="url(#glowCyan)"/>
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="68" x2="1280" y2="68"/>
+    <line x1="0" y1="136" x2="1280" y2="136"/>
+    <line x1="0" y1="204" x2="1280" y2="204"/>
+    <line x1="256" y1="0" x2="256" y2="340"/>
+    <line x1="512" y1="0" x2="512" y2="340"/>
+    <line x1="768" y1="0" x2="768" y2="340"/>
+    <line x1="1024" y1="0" x2="1024" y2="340"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="17" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Right-Side Decorative Unit Hypersphere (S^63 Star-Anchor Geometry) -->
+  <g transform="translate(1090, 102)">
+    <circle cx="0" cy="0" r="80" fill="url(#sphereGrad)" stroke="#475569" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <ellipse cx="0" cy="0" rx="80" ry="25" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <ellipse cx="0" cy="0" rx="30" ry="80" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Ordered Star Anchor Arc -->
+    <path d="M -62 38 Q 0 -64 66 -34" fill="none" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <!-- Query Vector Beam z toward 5-Star Anchor -->
+    <line x1="0" y1="0" x2="62" y2="-32" stroke="url(#rayGrad)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="4" fill="#E2E8F0"/>
+    <text x="16" y="4" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#7DD3FC">z (θ)</text>
+    <!-- 5 Star Anchor Nodes (1★ to 5★) -->
+    <circle cx="-62" cy="38" r="5.5" fill="#F43F5E" stroke="#FFE4E6" stroke-width="1.2"/>
+    <text x="-76" y="55" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" fill="#FDA4AF">1★</text>
+    <circle cx="-36" cy="-1" r="5.5" fill="#FB923C" stroke="#FFEDD5" stroke-width="1.2"/>
+    <text x="-52" y="-10" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" fill="#FDBA74">2★</text>
+    <circle cx="-4" cy="-24" r="5.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.2"/>
+    <text x="-12" y="-36" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" fill="#E2E8F0">3★</text>
+    <circle cx="31" cy="-38" r="6" fill="#34D399" stroke="#D1FAE5" stroke-width="1.2"/>
+    <text x="23" y="-50" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="10.5" font-weight="700" fill="#6EE7B7">4★</text>
+    <circle cx="66" cy="-34" r="8" fill="#FBBF24" stroke="#FEF3C7" stroke-width="2"/>
+    <text x="79" y="-29" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="800" fill="#FDE68A">5★</text>
+    <text x="0" y="96" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#94A3B8" letter-spacing="0.8">S⁶³ STAR-ANCHOR MANIFOLD</text>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="48" y="28" width="548" height="28" rx="14" fill="#1E293B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="66" cy="42" r="4" fill="#34D399"/>
+  <text x="80" y="46" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.7">PREFLIB 00040  •  MODERNBERT 421M  •  i-NHSM  •  KAN + PFM</text>
+
+  <!-- Main Title & Subtitle -->
+  <text x="48" y="114" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">Laya-KAN-PFM</text>
+  <text x="50" y="150" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="19.5" font-weight="500" fill="#CBD5E1">Zero-Leakage Multi-Criteria Hotel Recommender via</text>
+  <text x="50" y="177" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="19.5" font-weight="600" fill="#93C5FD">Hurdle-Gated Spherical Star-Anchor Retrieval &amp; Spline Interactions</text>
+
+  <!-- 4 Bottom KPI Glass Cards (y=214, height=96) -->
+  <!-- Card 1 -->
+  <rect x="48" y="216" width="276" height="94" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="48" y="216" width="276" height="4" rx="2" fill="#34D399"/>
+  <text x="68" y="256" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#34D399">0.2661★</text>
+  <text x="68" y="278" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Val Median MAE (Bayes-Opt)</text>
+  <text x="68" y="296" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" fill="#94A3B8">160,249 clean train • Ep 1</text>
+
+  <!-- Card 2 -->
+  <rect x="350" y="216" width="276" height="94" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="350" y="216" width="276" height="4" rx="2" fill="#60A5FA"/>
+  <text x="370" y="256" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#60A5FA">0.5943</text>
+  <text x="370" y="278" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Best Validation NLL Score</text>
+  <text x="370" y="296" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" fill="#94A3B8">Checkpointed → best_val.pt</text>
+
+  <!-- Card 3 -->
+  <rect x="652" y="216" width="276" height="94" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="652" y="216" width="276" height="4" rx="2" fill="#A78BFA"/>
+  <text x="672" y="256" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#A78BFA">0.2963★</text>
+  <text x="672" y="278" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Continuous Expected MAE</text>
+  <text x="672" y="296" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" fill="#94A3B8">16 RBF + 8 Fourier • Ep 4</text>
+
+  <!-- Card 4 -->
+  <rect x="954" y="216" width="278" height="94" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="954" y="216" width="278" height="4" rx="2" fill="#FBBF24"/>
+  <text x="974" y="256" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#FBBF24">+100.7%</text>
+  <text x="974" y="278" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">MAP@10 Ranking Gain</text>
+  <text x="974" y="296" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" fill="#94A3B8">0.9317 vs 0.4643 (KBS 2020)</text>
+</svg>
