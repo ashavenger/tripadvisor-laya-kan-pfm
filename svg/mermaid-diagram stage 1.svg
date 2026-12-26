@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1757.7579999999994 934.1000000000001" width="1757.7579999999994" height="934.1000000000001" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="S1_PRIORS" data-label="Bayesian Priors (Shrinkage K=2.0)">
+  <rect x="40" y="712.3000000000001" width="1235.6889999999994" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="712.3000000000001" width="1235.6889999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="726.3000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Bayesian Priors (Shrinkage K=2.0)</text>
+</g>
+<g class="subgraph" data-id="S1_HIST" data-label="Strict Causal Temporal History">
+  <rect x="1250.3369999999995" y="300.70000000000005" width="467.4209999999998" height="351.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1250.3369999999995" y="300.70000000000005" width="467.4209999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1262.3369999999995" y="314.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Strict Causal Temporal History</text>
+</g>
+<g class="subgraph" data-id="S1_CF" data-label="Collaborative Filtering Signal">
+  <rect x="1303.6889999999994" y="712.3000000000002" width="360.717" height="181.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1303.6889999999994" y="712.3000000000002" width="360.717" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1315.6889999999994" y="726.3000000000002" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Collaborative Filtering Signal</text>
+</g>
+<polyline class="edge" data-from="RAW_TR" data-to="FILT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1225.8136249999993,76.9 1225.8136249999993,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FILT" data-to="CLEAN_TR" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1225.8136249999993,161.8 1225.8136249999998,209.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CLEAN_TR" data-to="FC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1225.8136249999998,246.70000000000002 1225.8136249999998,295.70000000000005 605.7892499999998,295.70000000000005 605.7892499999998,610.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FC" data-to="GMU" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="605.7892499999998,647.3000000000001 605.7892499999998,701.8000000000001 185.5315,701.8000000000001 185.5315,756.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FC" data-to="LOO_H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="605.7892499999998,647.3000000000001 605.7892499999998,701.8000000000001 553.7339999999999,701.8000000000001 553.7339999999999,756.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FC" data-to="LOO_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="605.7892499999998,647.3000000000001 605.7892499999998,701.8000000000001 1026.0469999999996,701.8000000000001 1026.0469999999996,756.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CLEAN_TR" data-to="U_SEQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1225.8136249999998,246.70000000000002 1225.8136249999998,295.70000000000005 1484.0474999999994,295.70000000000005 1484.0474999999994,344.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_TENSOR" data-to="CF_CALC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1484.0474999999994,647.3000000000001 1484.0474999999994,756.3000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_SEQ" data-to="H_COND" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1484.0474999999994,381.6 1484.0474999999994,429.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_COND" data-to="H_SLICE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1484.0474999999994,466.50000000000006 1484.0474999999994,514.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_SLICE" data-to="H_TENSOR" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1484.0474999999994,551.4000000000001 1484.0474999999994,610.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CF_CALC" data-to="CF_SIG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1484.0474999999994,793.2000000000002 1484.0474999999994,841.2000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="RAW_TR" data-label="train_temporal.parquet (197k rows)" data-shape="rectangle">
+  <rect x="1104.8036249999996" y="40" width="242.01999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1225.8136249999995" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">train_temporal.parquet (197k rows)</text>
+</g>
+<g class="node" data-id="FILT" data-label="Filter: Rating &gt;= 1.0 &amp; Exclude 'showReview' &amp; Len &gt;= 100 chars" data-shape="rectangle">
+  <rect x="1025.1461249999995" y="124.9" width="401.3349999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1225.8136249999993" y="143.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Filter: Rating &gt;= 1.0 &amp; Exclude &#39;showReview&#39; &amp; Len &gt;= 100 chars</text>
+</g>
+<g class="node" data-id="CLEAN_TR" data-label="160,249 Clean Train Reviews" data-shape="rectangle">
+  <rect x="1121.4761249999997" y="209.8" width="208.67499999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1225.8136249999998" y="228.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">160,249 Clean Train Reviews</text>
+</g>
+<g class="node" data-id="FC" data-label="FeatureContext (Train Pool Only)" data-shape="rectangle">
+  <rect x="488.85474999999985" y="610.4000000000001" width="233.86899999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="605.7892499999998" y="628.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">FeatureContext (Train Pool Only)</text>
+</g>
+<g class="node" data-id="GMU" data-label="&quot;Global Priors: gmu = y.mean(), gasp[7" data-shape="rectangle">
+  <rect x="56" y="756.3000000000001" width="259.063" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="185.5315" y="774.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Global Priors: gmu = y.mean(), gasp[7</text>
+</g>
+<g class="node" data-id="LOO_H" data-label="Leave-One-Out Hotel Prior: mu_i = (ysum - y_i + K*gmu) / (cnt - 1 + K)" data-shape="rectangle">
+  <rect x="343.063" y="756.3000000000001" width="421.3419999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="553.7339999999999" y="774.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Leave-One-Out Hotel Prior: mu_i = (ysum - y_i + K*gmu) / (cnt - 1 + K)</text>
+</g>
+<g class="node" data-id="LOO_A" data-label="Leave-One-Out Aspect Prior: asp_i = (asum - asp_i + K*gasp) / (acnt - 1 + K)" data-shape="rectangle">
+  <rect x="792.4049999999997" y="756.3000000000001" width="467.2839999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1026.0469999999996" y="774.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Leave-One-Out Aspect Prior: asp_i = (asum - asp_i + K*gasp) / (acnt - 1 + K)</text>
+</g>
+<g class="node" data-id="U_SEQ" data-label="Per-User Review Sequence sorted by date" data-shape="rectangle">
+  <rect x="1338.5844999999995" y="344.70000000000005" width="290.926" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999994" y="363.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Per-User Review Sequence sorted by date</text>
+</g>
+<g class="node" data-id="H_COND" data-label="Condition: date_past &lt; date_current AND hotel_past != hotel_current" data-shape="rectangle">
+  <rect x="1266.3369999999995" y="429.6" width="435.4209999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999994" y="448.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Condition: date_past &lt; date_current AND hotel_past != hotel_current</text>
+</g>
+<g class="node" data-id="H_SLICE" data-label="Extract Latest M=10 Reviews" data-shape="rectangle">
+  <rect x="1380.0804999999996" y="514.5" width="207.934" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999997" y="532.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Extract Latest M=10 Reviews</text>
+</g>
+<g class="node" data-id="H_TENSOR" data-label="&quot;History Tensor [B, 10, 9" data-shape="rectangle">
+  <rect x="1394.9004999999995" y="610.4000000000001" width="178.29399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999994" y="628.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;History Tensor [B, 10, 9</text>
+</g>
+<g class="node" data-id="CF_CALC" data-label="CF Formula: pred = mu + sum(sim*dev) / sum(|sim|)" data-shape="rectangle">
+  <rect x="1319.6889999999994" y="756.3000000000002" width="328.717" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999994" y="774.7500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">CF Formula: pred = mu + sum(sim*dev) / sum(|sim|)</text>
+</g>
+<g class="node" data-id="CF_SIG" data-label="&quot;cf_sig Tensor [B, 3" data-shape="rectangle">
+  <rect x="1406.3859999999993" y="841.2000000000002" width="155.323" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1484.0474999999992" y="859.6500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_sig Tensor [B, 3</text>
+</g>
+</svg>

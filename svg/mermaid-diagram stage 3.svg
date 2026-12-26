@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1396.158 1086.8" width="1396.158" height="1086.8" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="B_ASP" data-label="Aspect Attention Branch">
+  <rect x="632.7959999999999" y="383.6" width="451.23074999999994" height="663.1999999999999" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="632.7959999999999" y="383.6" width="451.23074999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="644.7959999999999" y="397.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Aspect Attention Branch</text>
+</g>
+<g class="subgraph" data-id="B_HOTEL" data-label="Hotel Representation Tower">
+  <rect x="322.474" y="40" width="397.02599999999995" height="323.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="322.474" y="40" width="397.02599999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="334.474" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Hotel Representation Tower</text>
+</g>
+<g class="subgraph" data-id="B_USER" data-label="User Attention &amp; History Aggregation">
+  <rect x="40" y="383.6" width="572.7959999999999" height="493.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="383.6" width="572.7959999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="397.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">User Attention &amp; History Aggregation</text>
+</g>
+<g class="subgraph" data-id="B_KAN" data-label="Rescaled Spline KAN Branch">
+  <rect x="739.5" y="40" width="616.6579999999999" height="323.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="739.5" y="40" width="616.6579999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="751.5" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Rescaled Spline KAN Branch</text>
+</g>
+<polyline class="edge" data-from="CF_PROJ" data-to="CF_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.557,76.9 235.557,132.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LIFT_A" data-to="ADD_ID" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,521.4000000000001 884.7727499999999,569.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADD_ID" data-to="MHA" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,606.3000000000001 884.7727499999999,630.3000000000001 802.7804999999998,630.3000000000001 802.7804999999998,654.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADD_ID" data-to="RES_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,606.3000000000001 884.7727499999999,630.3000000000001 884.7727499999999,630.3000000000001 884.7727499999999,739.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MHA" data-to="RES_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="802.7804999999998,691.2 802.7804999999998,703.2 832.0860833333331,703.2 832.0860833333331,739.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RES_A" data-to="MEAN_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,776.1 884.7727499999999,824.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MEAN_A" data-to="POOL_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,861 884.7727499999999,909" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="POOL_A" data-to="ASP_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="884.7727499999999,945.9 884.7727499999999,993.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CAT_H" data-to="H_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="520.987,169.8 520.987,225.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_MLP" data-to="H_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="520.987,262.70000000000005 520.987,310.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_H_MLP" data-to="U_ATTN" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.76849999999996,521.4 227.76849999999996,545.4000000000001 289.14224999999993,545.4000000000001 289.14224999999993,569.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_ATTN" data-to="U_WEIGHTS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="289.14224999999993,606.3000000000001 289.14224999999993,654.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_WEIGHTS" data-to="U_WSUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="289.14224999999993,691.2 289.14224999999993,703.2 264.02966666666657,703.2 264.02966666666657,739.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_H_MLP" data-to="U_WSUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.76849999999996,521.4 227.76849999999996,545.4000000000001 227.76849999999996,545.4000000000001 227.76849999999996,739.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_WSUM" data-to="U_DROP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.76849999999996,776.1 227.76849999999996,824.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_NORM" data-to="KAN_B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1043.7534999999998,169.8 1043.7534999999998,197.8 1196.918,197.8 1196.918,225.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_NORM" data-to="KAN_S" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1043.7534999999998,169.8 1043.7534999999998,197.8 890.5889999999999,197.8 890.5889999999999,225.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_B" data-to="KAN_SUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1196.918,262.70000000000005 1196.918,286.70000000000005 1043.7535,286.70000000000005 1043.7535,310.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_S" data-to="KAN_SUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="890.5889999999999,262.70000000000005 890.5889999999999,286.70000000000005 1043.7535,286.70000000000005 1043.7535,310.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="CF_IN" data-label="&quot;cf_sig [B, 3" data-shape="rectangle">
+  <rect x="40" y="40" width="108.64" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="94.32" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_sig [B, 3</text>
+</g>
+<g class="node" data-id="CF_PROJ" data-label="CF_PROJ" data-shape="rectangle">
+  <rect x="184.201" y="40" width="102.71199999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.557" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">CF_PROJ</text>
+</g>
+<g class="node" data-id="CF_OUT" data-label="&quot;cf_s_rep [B, 64" data-shape="rectangle">
+  <rect x="168.64" y="132.9" width="133.834" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.557" y="151.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_s_rep [B, 64</text>
+</g>
+<g class="node" data-id="ASP_PRIOR" data-label="&quot;7 Aspect Priors [B, 7" data-shape="rectangle">
+  <rect x="648.7959999999999" y="427.6" width="164.95600000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="731.2739999999999" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;7 Aspect Priors [B, 7</text>
+</g>
+<g class="node" data-id="ASP_ID_E" data-label="&quot;Learned aspect_id_emb [7, 64" data-shape="rectangle">
+  <rect x="833.752" y="427.6" width="222.013" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="944.7584999999999" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Learned aspect_id_emb [7, 64</text>
+</g>
+<g class="node" data-id="LIFT_A" data-label="LIFT_A" data-shape="rectangle">
+  <rect x="840.8267499999998" y="484.5" width="87.892" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="502.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LIFT_A</text>
+</g>
+<g class="node" data-id="ADD_ID" data-label="ADD_ID" data-shape="rectangle">
+  <rect x="840.8267499999998" y="569.4000000000001" width="87.892" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="587.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ADD_ID</text>
+</g>
+<g class="node" data-id="MHA" data-label="&quot;MultiheadAttention(d=64, heads=4) -&gt; [B, 7, 64" data-shape="rectangle">
+  <rect x="648.7959999999999" y="654.3000000000001" width="307.9689999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="802.7804999999998" y="672.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;MultiheadAttention(d=64, heads=4) -&gt; [B, 7, 64</text>
+</g>
+<g class="node" data-id="RES_A" data-label="&quot;Residual Connection + LayerNorm(64) [B, 7, 64" data-shape="rectangle">
+  <rect x="726.7127499999999" y="739.2" width="316.1199999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="757.6500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Residual Connection + LayerNorm(64) [B, 7, 64</text>
+</g>
+<g class="node" data-id="MEAN_A" data-label="&quot;Mean Pool across 7 Aspects [B, 64" data-shape="rectangle">
+  <rect x="760.4282499999998" y="824.1" width="248.689" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="842.5500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Mean Pool across 7 Aspects [B, 64</text>
+</g>
+<g class="node" data-id="POOL_A" data-label="aspect_pool: Linear(64, 64) -&gt; LayerNorm(64) -&gt; GELU()" data-shape="rectangle">
+  <rect x="701.5187499999998" y="909" width="366.50800000000004" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="927.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">aspect_pool: Linear(64, 64) -&gt; LayerNorm(64) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="ASP_OUT" data-label="&quot;asp_pooled [B, 64" data-shape="rectangle">
+  <rect x="809.7047499999999" y="993.9" width="150.136" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="884.7727499999999" y="1012.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;asp_pooled [B, 64</text>
+</g>
+<g class="node" data-id="H_EMB_IN" data-label="&quot;hotel_emb [B, 32" data-shape="rectangle">
+  <rect x="338.474" y="84" width="139.762" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="408.355" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;hotel_emb [B, 32</text>
+</g>
+<g class="node" data-id="CAT_H" data-label="CAT_H" data-shape="rectangle">
+  <rect x="478.52299999999997" y="132.9" width="84.928" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="520.987" y="151.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">CAT_H</text>
+</g>
+<g class="node" data-id="H_MLP" data-label="hotel_mlp: Linear(113, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="338.474" y="225.8" width="365.02599999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="520.987" y="244.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hotel_mlp: Linear(113, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="H_REP" data-label="&quot;h_rep [B, 64" data-shape="rectangle">
+  <rect x="462.962" y="310.70000000000005" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="520.987" y="329.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;h_rep [B, 64</text>
+</g>
+<g class="node" data-id="HIST_IN" data-label="&quot;History Tensor [B, 10, 9" data-shape="rectangle">
+  <rect x="206.87" y="427.6" width="178.29399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="296.017" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;History Tensor [B, 10, 9</text>
+</g>
+<g class="node" data-id="U_QUERY" data-label="&quot;Learned user_query [64" data-shape="rectangle">
+  <rect x="405.164" y="427.6" width="191.63199999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="500.97999999999996" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Learned user_query [64</text>
+</g>
+<g class="node" data-id="U_H_MLP" data-label="U_H_MLP" data-shape="rectangle">
+  <rect x="176.04199999999994" y="484.5" width="103.453" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="227.76849999999996" y="502.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">U_H_MLP</text>
+</g>
+<g class="node" data-id="U_ATTN" data-label="U_ATTN" data-shape="rectangle">
+  <rect x="242.23224999999994" y="569.4000000000001" width="93.82000000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="289.14224999999993" y="587.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">U_ATTN</text>
+</g>
+<g class="node" data-id="U_WEIGHTS" data-label="&quot;Softmax Attention Weights [B, 10" data-shape="rectangle">
+  <rect x="177.39474999999996" y="654.3000000000001" width="223.49499999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="289.14224999999993" y="672.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Softmax Attention Weights [B, 10</text>
+</g>
+<g class="node" data-id="U_WSUM" data-label="&quot;Weighted Sum: agg_hist [B, 64" data-shape="rectangle">
+  <rect x="118.98499999999999" y="739.2" width="217.56699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="227.76849999999996" y="757.6500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Weighted Sum: agg_hist [B, 64</text>
+</g>
+<g class="node" data-id="U_DROP" data-label="Cold-Start Dropout: 50% random zeroing during train" data-shape="rectangle">
+  <rect x="56" y="824.1" width="343.5369999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="227.76849999999996" y="842.5500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Cold-Start Dropout: 50% random zeroing during train</text>
+</g>
+<g class="node" data-id="PERS_IN" data-label="&quot;persona [B, 64" data-shape="rectangle">
+  <rect x="56" y="427.6" width="130.87" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="121.435" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;persona [B, 64</text>
+</g>
+<g class="node" data-id="ASP_IN" data-label="&quot;7 Aspect Priors [B, 7" data-shape="rectangle">
+  <rect x="755.5" y="84" width="164.95600000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="837.9780000000001" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;7 Aspect Priors [B, 7</text>
+</g>
+<g class="node" data-id="KAN_NORM" data-label="KAN_NORM" data-shape="rectangle">
+  <rect x="986.8399999999999" y="132.9" width="113.827" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1043.7534999999998" y="151.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">KAN_NORM</text>
+</g>
+<g class="node" data-id="KAN_B" data-label="&quot;Base Path: SiLU(x) @ base_weight -&gt; [B, 16" data-shape="rectangle">
+  <rect x="1053.6779999999999" y="225.8" width="286.47999999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1196.918" y="244.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Base Path: SiLU(x) @ base_weight -&gt; [B, 16</text>
+</g>
+<g class="node" data-id="KAN_S" data-label="&quot;Spline Path: 8 Gaussian RBFs over [-1, 1" data-shape="rectangle">
+  <rect x="755.5" y="225.8" width="270.178" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="890.5889999999999" y="244.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Spline Path: 8 Gaussian RBFs over [-1, 1</text>
+</g>
+<g class="node" data-id="KAN_SUM" data-label="&quot;k_rep = base_out + spline_out [B, 16" data-shape="rectangle">
+  <rect x="918.2975" y="310.70000000000005" width="250.91199999999992" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1043.7535" y="329.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;k_rep = base_out + spline_out [B, 16</text>
+</g>
+</svg>

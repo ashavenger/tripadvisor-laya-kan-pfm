@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2019.8345000000002 516.5" width="2019.8345000000002" height="516.5" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="PFM_PROJ" data-label="Field Subspace Projections (Mapping to K=16)">
+  <rect x="40" y="40" width="908.3140000000001" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="908.3140000000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Field Subspace Projections (Mapping to K=16)</text>
+</g>
+<g class="subgraph" data-id="PFM_VECTOR" data-label="Vectorized Pairwise Interaction (15 Pairs)">
+  <rect x="976.3140000000001" y="40" width="583.7560000000001" height="436.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="976.3140000000001" y="40" width="583.7560000000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="988.3140000000001" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Vectorized Pairwise Interaction (15 Pairs)</text>
+</g>
+<g class="subgraph" data-id="DEEP_FUSION" data-label="Deep Latent Fusion MLP">
+  <rect x="1588.0700000000002" y="40" width="391.7645" height="351.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1588.0700000000002" y="40" width="391.7645" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1600.0700000000002" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Deep Latent Fusion MLP</text>
+</g>
+<polyline class="edge" data-from="P_U" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1121.0300000000002,120.9 1121.0300000000002,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_H" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1216.174,120.9 1216.174,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_CF" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1315.7640000000001,120.9 1315.7640000000001,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_T" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1415.3540000000003,120.9 1415.3540000000003,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_K" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1510.498,120.9 1510.498,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_S" data-to="STACK_V" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1025.886,120.9 1025.886,144.9 1265.969,144.9 1265.969,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="STACK_V" data-to="SUM_SQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1265.969,205.8 1265.969,229.8 1371.339,229.8 1371.339,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="STACK_V" data-to="SQ_SUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1265.969,205.8 1265.969,229.8 1160.599,229.8 1160.599,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SUM_SQ" data-to="PFM_DIFF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1371.339,290.70000000000005 1371.339,314.70000000000005 1265.969,314.70000000000005 1265.969,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SQ_SUM" data-to="PFM_DIFF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1160.599,290.70000000000005 1160.599,314.70000000000005 1265.969,314.70000000000005 1265.969,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PFM_DIFF" data-to="PFM_RES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1265.969,375.6 1265.969,423.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CAT_ALL" data-to="F_L1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1812.814,120.9 1812.814,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F_L1" data-to="F_L2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1812.814,205.8 1812.814,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F_L2" data-to="FUSED_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1812.814,290.70000000000005 1812.814,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="U_IN" data-label="&quot;u_rep [B, 64" data-shape="rectangle">
+  <rect x="213.38800000000003" y="84" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="271.413" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;u_rep [B, 64</text>
+</g>
+<g class="node" data-id="H_IN" data-label="&quot;h_rep [B, 64" data-shape="rectangle">
+  <rect x="519.272" y="84" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="577.297" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;h_rep [B, 64</text>
+</g>
+<g class="node" data-id="NBR_IN" data-label="&quot;nbr_rep [B, 64" data-shape="rectangle">
+  <rect x="56" y="84" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="120.694" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;nbr_rep [B, 64</text>
+</g>
+<g class="node" data-id="TEXT_IN" data-label="&quot;text_rep [B, 64" data-shape="rectangle">
+  <rect x="663.322" y="84" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="728.016" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;text_rep [B, 64</text>
+</g>
+<g class="node" data-id="KAN_IN" data-label="&quot;k_rep [B, 16" data-shape="rectangle">
+  <rect x="820.71" y="84" width="111.604" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="876.5120000000001" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;k_rep [B, 16</text>
+</g>
+<g class="node" data-id="CF_IN" data-label="&quot;cf_s_rep [B, 64" data-shape="rectangle">
+  <rect x="357.438" y="84" width="133.834" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="424.355" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_s_rep [B, 64</text>
+</g>
+<g class="node" data-id="P_U" data-label="P_U" data-shape="rectangle">
+  <rect x="1087.458" y="84" width="67.144" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1121.0300000000002" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_U</text>
+</g>
+<g class="node" data-id="P_H" data-label="P_H" data-shape="rectangle">
+  <rect x="1182.602" y="84" width="67.144" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1216.174" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_H</text>
+</g>
+<g class="node" data-id="P_CF" data-label="P_CF" data-shape="rectangle">
+  <rect x="1277.746" y="84" width="76.036" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1315.7640000000001" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_CF</text>
+</g>
+<g class="node" data-id="P_T" data-label="P_T" data-shape="rectangle">
+  <rect x="1381.7820000000002" y="84" width="67.144" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1415.3540000000003" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_T</text>
+</g>
+<g class="node" data-id="P_K" data-label="P_K" data-shape="rectangle">
+  <rect x="1476.9260000000002" y="84" width="67.144" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1510.498" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_K</text>
+</g>
+<g class="node" data-id="P_S" data-label="P_S" data-shape="rectangle">
+  <rect x="992.3140000000001" y="84" width="67.144" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1025.886" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">P_S</text>
+</g>
+<g class="node" data-id="STACK_V" data-label="&quot;Stack 6 Fields: V in R^[B, 6, 16" data-shape="rectangle">
+  <rect x="1158.6675" y="168.9" width="214.60299999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1265.969" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Stack 6 Fields: V in R^[B, 6, 16</text>
+</g>
+<g class="node" data-id="SUM_SQ" data-label="&quot;(sum_f V_f)^2 in R^[B, 16" data-shape="rectangle">
+  <rect x="1279.969" y="253.8" width="182.73999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1371.339" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;(sum_f V_f)^2 in R^[B, 16</text>
+</g>
+<g class="node" data-id="SQ_SUM" data-label="&quot;sum_f (V_f^2) in R^[B, 16" data-shape="rectangle">
+  <rect x="1069.229" y="253.8" width="182.73999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1160.599" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;sum_f (V_f^2) in R^[B, 16</text>
+</g>
+<g class="node" data-id="PFM_DIFF" data-label="0.5 * ( (sum V)^2 - sum(V^2) )" data-shape="rectangle">
+  <rect x="1164.2250000000001" y="338.70000000000005" width="203.488" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1265.969" y="357.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">0.5 * ( (sum V)^2 - sum(V^2) )</text>
+</g>
+<g class="node" data-id="PFM_RES" data-label="&quot;pfm_out [B, 16" data-shape="rectangle">
+  <rect x="1205.721" y="423.6" width="120.49600000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1265.969" y="442.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;pfm_out [B, 16</text>
+</g>
+<g class="node" data-id="H_BIAS_IN" data-label="&quot;hotel_bias [B, 1" data-shape="rectangle">
+  <rect x="1604.0700000000002" y="84" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1668.7640000000001" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;hotel_bias [B, 1</text>
+</g>
+<g class="node" data-id="CAT_ALL" data-label="CAT_ALL" data-shape="rectangle">
+  <rect x="1761.458" y="84" width="102.71199999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1812.814" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">CAT_ALL</text>
+</g>
+<g class="node" data-id="F_L1" data-label="Linear(337, 128) -&gt; LayerNorm(128) -&gt; GELU()" data-shape="rectangle">
+  <rect x="1661.7935000000002" y="168.9" width="302.041" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1812.8140000000003" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Linear(337, 128) -&gt; LayerNorm(128) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="F_L2" data-label="Linear(128, 64) -&gt; LayerNorm(64)" data-shape="rectangle">
+  <rect x="1696.2500000000002" y="253.8" width="233.128" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1812.8140000000003" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Linear(128, 64) -&gt; LayerNorm(64)</text>
+</g>
+<g class="node" data-id="FUSED_OUT" data-label="&quot;fused Master Vector [B, 64" data-shape="rectangle">
+  <rect x="1712.9225000000001" y="338.70000000000005" width="199.783" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1812.814" y="357.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;fused Master Vector [B, 64</text>
+</g>
+</svg>

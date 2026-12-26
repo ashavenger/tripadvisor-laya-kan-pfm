@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripAdvisor Dataset Explorer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #0d1117;
+      --foreground: #e6edf3;
+      --card: #161b22;
+      --border: #30363d;
+      --muted-foreground: #8b949e;
+      --primary: #58a6ff;
+      --primary-foreground: #0d1117;
+    }
+    .not-rated { color: #94a3b8; background-color: rgba(148, 163, 184, 0.12); }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 3px; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 min-h-screen">
+
+  <div class="mb-4 pb-3 border-b border-[var(--border)]">
+    <div class="flex items-center justify-between flex-wrap gap-2">
+      <div>
+        <h1 class="text-lg font-bold tracking-tight text-[var(--foreground)] flex items-center gap-2">
+          <span>🏨</span> TripAdvisor Multi-Criteria Dataset Explorer
+        </h1>
+        <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+          PrefLib 00040 &bull; 246,399 Records &bull; 1,850 Hotels Across the Globe
+        </p>
+      </div>
+      <div class="flex gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] font-medium text-[var(--foreground)]">
+          7 Aspect Criteria + Overall
+        </span>
+      </div>
+    </div>
+
+    <div class="flex gap-1.5 mt-3 overflow-x-auto pb-1" id="filterContainer">
+      <button onclick="filterCategory('all')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] font-medium transition" data-cat="all">All Records</button>
+      <button onclick="filterCategory('family')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition" data-cat="family">Family Travel</button>
+      <button onclick="filterCategory('business')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition" data-cat="business">Business / Elite</button>
+      <button onclick="filterCategory('luxury')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition" data-cat="luxury">Luxury ($1,438 Paris)</button>
+      <button onclick="filterCategory('budget')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition" data-cat="budget">Budget Motel ($64 SF)</button>
+      <button onclick="filterCategory('missing')" class="filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition" data-cat="missing">Missing Aspects (-1)</button>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+    <div class="lg:col-span-7 space-y-2.5" id="recordsList"></div>
+
+    <div class="lg:col-span-5">
+      <div class="sticky top-4 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 shadow-sm" id="detailPane">
+        <div class="text-center py-10 text-[var(--muted-foreground)] text-sm">
+          Select a hotel record from the left to inspect its full ratings, price, and raw review text.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const dataset = [{"hotel_id": "100504", "user_id": "selizabethm", "price": "302", "location": "Seattle Washington", "overall": "5", "value": "4", "rooms": "5", "location_r": "5", "cleanliness": "5", "front_desk": "5", "service": "5", "business": "-1", "date": "12/23/2008", "review": "Wonderful time- even with the snow! What a great experience! From the goldfish in the room (which my daughter loved) to the fact that the valet parking staff who put on my chains on for me it was fabulous. The staff was attentive and went above and beyond to make our stay enjoyable. Oh; and about the parking: the charge is about what you would pay at any garage or lot- and I bet they wouldn't help you out in the snow!"}, {"hotel_id": "100504", "user_id": "IndieLady", "price": "302", "location": "Seattle Washington", "overall": "4", "value": "5", "rooms": "4", "location_r": "5", "cleanliness": "4", "front_desk": "5", "service": "5", "business": "-1", "date": "11/13/2008", "review": "Lovely hotel; unique decor; friendly front desk staff; central location It's only recently that I've started staying at boutique hotels; so I'm definitely not an expert on the subtleties that these types of establishments provide. But I've already stayed at a few Kimptons and I must say that my experiences are mostly good. Hotel Monaco is no exception. The decor at the Kimpton Hotels is always unique - they have a wonderful way of pulling off colors; textures and patterns so one feels cool and trendy yet comfortable. The lobby and lounge were decorated really nicely in very rich tones. Our room provided a nice view and had this modern; romantic; shabby-chic feel to it; for lack of a better description. All the staff was friendly and helpful without any attitude. Sazerac Restaurant served us delicious breakfast in a really great setting. Seattle is a cute town in and of itself; so the hotel only enhanced our stay. The location was ideal! We walked everywhere and had no need for a taxi. There are lots of restaurants nearby; and it only took a good 10-15 minutes to walk to Pike Place Market. From what I remember; the library is right across the street and is a must see. Gorgeous architecture. Overall; this was a nice hotel and I'd stay here again. I only gave it 4-stars because I recently stayed at a Shangri-La and was so wowed by the experience. But if I hadn't been; the Hotel Monaco would've gotten another star!"}, {"hotel_id": "100504", "user_id": "Hilobb", "price": "302", "location": "Seattle Washington", "overall": "4", "value": "4", "rooms": "4", "location_r": "3", "cleanliness": "4", "front_desk": "5", "service": "-1", "business": "4", "date": "11/11/2008", "review": "Nice hotel; expensive parking We got a good deal to stay at this hotel for our anniversary. We arrived late in the evening; and we took the advice of previous reviews and did the valet parking. Check in was very quick and easy. We were a little disappointed by the (non-existent) view from the room; but the room itself was clean and a nice size. The bed was comfortable; but I woke up with a stiff neck from the high pillows. It was not as soundproof as we like...we heard music from the next room at night; and in the morning there were loud bangs from doors opening and closing; and we could hear people talking in the hallway. Maybe we just had noisy neighbors. The aveda bath products were nice. We did not get a goldfish for our stay; though that is a nice touch and we would've taken advantage of it if we were staying longer. Location is great; within walking distance of shopping. Overall a nice experience; except for having to pay $40 for parking one night!"}, {"hotel_id": "100504", "user_id": "Chiantigirl24", "price": "302", "location": "Seattle Washington", "overall": "5", "value": "5", "rooms": "5", "location_r": "5", "cleanliness": "5", "front_desk": "5", "service": "5", "business": "5", "date": "11/04/2008", "review": "Fabulous hotel Location and service are great. The valet was a doll; the front desk got me to my room quickly and everytime I passed through the lobby; the staff had huge smiles on their faces. I will be staying here often and would recommend to anyone. Valet parking is the only way to go. Starbucks is on the same block for those who need their lattes first thing in the morning!"}, {"hotel_id": "100504", "user_id": "ATudorQuene", "price": "302", "location": "Seattle Washington", "overall": "5", "value": "5", "rooms": "5", "location_r": "5", "cleanliness": "5", "front_desk": "5", "service": "5", "business": "5", "date": "06/16/2008", "review": "AbFab Times at the Hotel Monaco - We Miss You Belle! Belle and Belle; Too"}, {"hotel_id": "100504", "user_id": "BritBorn", "price": "302", "location": "Seattle Washington", "overall": "4", "value": "-1", "rooms": "-1", "location_r": "-1", "cleanliness": "-1", "front_desk": "-1", "service": "-1", "business": "-1", "date": "01/30/2008", "review": "Elegant but friendly; not stuffy My husband and I stayed here one night with our son and daughter-in-law in the next room. Our room looked out onto Spring Street. The room was not particularly large; but it was fine for our needs. The bathroom was all inclusive. It was all very luxurious except that the bathroom sink was very slow-draining. You have turn-down service; fun colorful bathrobes and the NY Times in the morning. There is a coffee maker but the one in our room had a defect. It said pause pour but when I lifted the coffee pot it leaked all over which means the filter basket was missing the mechanism. The service was excellent from the valet to the bellman to the front desk people. You do not park your car in their lot; the only choice you have is to use the valet. It is about $30/day charge for the parking lot which is added to your bill and of course you tip the people each time they get your car so we only took the car out once to go to the Space Needle Restaurant. We walked to Pike Place Market and other places in the area. Bring good walking shoes and be prepared for hills. There is an Hour of Indulgence in the lobby from 5 to 6 p.m. but I really feel the word indulgence should be removed and they should just call it Happy Hour. They had one red wine; one white wine; one type of soda and absolutely nothing to eat. No snack to go with the drinks. I asked a woman who was pouring drinks if there was anything like peanuts -- anything at all and she said no; but that sounds like a good idea. I'm sure they have people ask all the time even though she acted like I was the first person who ever inquired. For such a fancy hotel; I was really surprised and wondered why they used the word indulgence. I have stayed at Inn Suites hotels where they have a happy hour with drinks and popcorn so you would think a Kimpton hotel would have some kind of snack.This is a pet-friendly hotel which was so surprising to me. I guess it just seems too elegant for that but I will say it was very clean and I never got the slightest hint of pet odors.There is a restaurant in this hotel; but we did not eat there so I can't comment on that."}, {"hotel_id": "100504", "user_id": "ATripAdvisorMember", "price": "302", "location": "Seattle Washington", "overall": "5", "value": "5", "rooms": "5", "location_r": "-1", "cleanliness": "5", "front_desk": "-1", "service": "5", "business": "-1", "date": "12/29/2005", "review": "Outstanding service We decided to give Hotel Monaco a try after reading the positive reviews here on TripAdvisor; and having had excellent experiences at Kimpton Hotels in other cities.I've stayed at several downtown Seattle hotels before (including Sheraton; Grand Hyatt; The W) and while I had positive experiences at all of them; I would certainly return to Hotel Monaco before the others. It was truly outstanding in all areas from decor; cleanliness; and especially the service.The reservations and check-in process was flawless. I made a couple specific requests by email prior to our stay; and the staff always returned my emails promptly; ready to assist. We splurged and stayed in the Mediterrean Suite; which was wonderful. There was an emormous jet tub; and the room was spacious; very comfortable; and clean. The free internet access was also a plus. All other Seattle hotels I've been to have a fee.I was blown away by the friendly and competent staff at Hotel Monaco. Everyone from the front desk staff to the concierge to the housekeeping staff were incredibly friendly and helpful.The only downside of our stay was that our hotel room smelled a bit of ciagrette smoke. I had specifically requested a nonsmoking room. When I called the front desk; they assured us that we were on a nonsmoking floor; but that they'd be happy to move us to another room immedietly if we were not happy. Because we so enjoyed our unique suite; we decided to stay rather than move to a smaller room. We were more irritated by the guests who'd stayed before us and smoked in a nonsmoking room than we were with the hotel; which made efforts to remedy the situation.Following our stay; I received a thoughtful and personal email from one of their staff members apologizing for the occurence and guaranteeing that the problem would be discussed with housekeeping in an effort to more thoroughly clean rooms of smoke in the future. I was extremely impressed with this timely response; especially because I'd never made a formal complaint about the room; I had just mentioned it briefly. We were offered a discount on our next stay because of the inconvience; but even without a discount; I would make Hotel Monaco my #1 hotel choice in Seattle."}, {"hotel_id": "100509", "user_id": "inntelligent", "price": "122", "location": "Seattle Washington", "overall": "5", "value": "5", "rooms": "4", "location_r": "4", "cleanliness": "4", "front_desk": "4", "service": "4", "business": "4", "date": "11/13/2007", "review": "uncanny style this is not a hotel for everyone; it's highly edited; highly stylized; definately not one size fits all...think Rei Kawakubo and not Dockers...in fact; if you own Dockers; stop reading this right now.for everyone else listening; pack your old Factory kit and spend a Warholesque journey to the sublime..."}, {"hotel_id": "100544", "user_id": "NZSailfish", "price": "144", "location": "Seattle Washington", "overall": "5", "value": "-1", "rooms": "-1", "location_r": "-1", "cleanliness": "-1", "front_desk": "-1", "service": "-1", "business": "-1", "date": "09/04/2004", "review": "Much better than we expected We stayed in August 2004 and after reading some of these reviews we approached the hotel with some trepedation. What we found was great. We had room 605 which turned out to be a comfortable sitting room (with kitchenette); a large bedroom and bathroom. It was quiet; light; airy and spacious. The location was perfect for walking to all the attractions and the many restaurants close by. After traveling thru the States for a month; this was the best value for money accomodation we had anywhere."}, {"hotel_id": "113927", "user_id": "SMC82", "price": "64", "location": "San Francisco California", "overall": "4", "value": "4", "rooms": "4", "location_r": "4", "cleanliness": "4", "front_desk": "4", "service": "-1", "business": "-1", "date": "12/03/2008", "review": "great location We needed somewhere to stay on a budget in San Francisco looking online it didn't seem an easy task. There were plenty of choices but they had awful reviews or were in bad areas. This was slightly more than we wanted to spend but still very cheap at \u62e233 a night.The location was excellent; just a short walk to the marina for views of the Golden Gate Bridge Alcatraz; it also felt very safe.The hotel looked like a converted (big) house - the bed was comfortable; the room was clean; the bathroom was fine apart from the shower head being fixed on the wall about my shoulder height making it a bit annoying for washing my hair but nothing that would make me not go back.The road noise was kept out fine with the windows shut though the room could be quite warm so we opened them while we were awake. You could hear noises from the other rooms very easily which could be annoying if there were noisy guests staying; luckily we were disturbed very little.We never ate the breakfast so can't comment on it.Overall we would go back to this hotel is we were on a budget."}, {"hotel_id": "188729", "user_id": "HeavyTraveller73", "price": "1,438", "location": "Paris Ile de France", "overall": "5", "value": "5", "rooms": "5", "location_r": "5", "cleanliness": "5", "front_desk": "5", "service": "5", "business": "5", "date": "10/27/2008", "review": "Stellar Hotel Le Bristol Paris is an elegant hotel with great service. I got early check-in; room upgrade and a bottle of Sancerre Grand Cuvee packed in a wooden box with a greeting card from the hotel's manager. Everybody in the hotel was very helpful and accommodating. Hotel has a very special; homelike atmosphere.Room was spacious; clean and quiet. Luxury toiletries (Hermes; Anne Semonin); prompt room service; excellent breakfast buffet (included in room price); one of the best dinners I've ever had (Restaurant Le Bristol deserves 3 Michelin stars instead of 2 which it currently holds). Nice pool and a small gym in the 6th floor where you can see the rooftops of Parisian houses.Hotel is pricey but worth every euro. Highly recommended."}];
+
+    dataset.forEach((item, idx) => {
+      item.id = idx;
+      item.categories = ['all'];
+      const p = parseInt(item.price.replace(/,/g, ''));
+      if (p >= 500) item.categories.push('luxury');
+      if (p <= 80) item.categories.push('budget');
+      const rLower = item.review.toLowerCase();
+      if (rLower.includes('daughter') || rLower.includes('family') || rLower.includes('children') || rLower.includes('son')) item.categories.push('family');
+      if (rLower.includes('business') || item.user_id === 'HeavyTraveller73' || rLower.includes('corporate') || rLower.includes('diamond member')) item.categories.push('business');
+      if ([item.value, item.rooms, item.location_r, item.cleanliness, item.front_desk, item.service, item.business].includes('-1')) item.categories.push('missing');
+    });
+
+    let activeFilter = 'all';
+    let selectedId = 0;
+
+    function renderStar(val) {
+      if (val === '-1') return '<span class="px-1 py-0.5 rounded text-[11px] font-mono not-rated">N/A</span>';
+      return '<span class="font-semibold text-amber-500 font-mono">' + val + '★</span>';
+    }
+
+    function renderList() {
+      const container = document.getElementById('recordsList');
+      container.innerHTML = '';
+      
+      const filtered = dataset.filter(d => activeFilter === 'all' || d.categories.includes(activeFilter));
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="p-6 text-center text-sm text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-xl">No records match this filter.</div>';
+        return;
+      }
+
+      filtered.forEach(d => {
+        const isSelected = d.id === selectedId;
+        const card = document.createElement('div');
+        card.className = `p-3 rounded-xl border transition cursor-pointer ${
+          isSelected 
+            ? 'bg-[var(--card)] border-[var(--primary)] shadow-sm ring-1 ring-[var(--primary)]' 
+            : 'bg-[var(--card)] border-[var(--border)] hover:border-[var(--muted-foreground)]'
+        }`;
+        card.onclick = () => selectRecord(d.id);
+
+        const hasMissing = [d.value, d.rooms, d.location_r, d.cleanliness, d.front_desk, d.service, d.business].includes('-1');
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <div>
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="font-mono text-xs font-semibold px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--border)]">
+                  Hotel #${d.hotel_id}
+                </span>
+                <span class="text-xs font-medium text-[var(--foreground)]">${d.user_id}</span>
+                <span class="text-[11px] text-[var(--muted-foreground)]">(${d.date})</span>
+              </div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-1 flex items-center gap-1.5">
+                <span>📍 ${d.location}</span>
+                <span>&bull;</span>
+                <span class="font-semibold text-[var(--foreground)]">$${d.price}/night</span>
+              </div>
+            </div>
+            <div class="text-right flex flex-col items-end">
+              <div class="text-xs font-bold text-amber-500 bg-amber-500/10 px-2 py-0.5 rounded-lg border border-amber-500/20 inline-block">
+                Overall: ${d.overall}★
+              </div>
+              ${hasMissing ? '<span class="text-[10px] text-rose-400 mt-1 font-mono">Contains -1</span>' : ''}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 sm:grid-cols-7 gap-1 mt-2 pt-2 border-t border-[var(--border)] text-[11px]">
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Value</div><div>${renderStar(d.value)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Rooms</div><div>${renderStar(d.rooms)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Location</div><div>${renderStar(d.location_r)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Clean</div><div>${renderStar(d.cleanliness)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Desk</div><div>${renderStar(d.front_desk)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Service</div><div>${renderStar(d.service)}</div></div>
+            <div class="text-center"><div class="text-[var(--muted-foreground)] text-[10px]">Business</div><div>${renderStar(d.business)}</div></div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function selectRecord(id) {
+      selectedId = id;
+      renderList();
+      const d = dataset.find(item => item.id === id);
+      if (!d) return;
+
+      const pane = document.getElementById('detailPane');
+      const hasMissing = [d.value, d.rooms, d.location_r, d.cleanliness, d.front_desk, d.service, d.business].includes('-1');
+
+      pane.innerHTML = `
+        <div class="border-b border-[var(--border)] pb-3 mb-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-[var(--primary)]">RECORD INSPECTION</span>
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">
+              Overall: ${d.overall} / 5
+            </span>
+          </div>
+          <h2 class="text-sm font-bold text-[var(--foreground)] mt-1">
+            Hotel ${d.hotel_id} &bull; ${d.user_id}
+          </h2>
+          <div class="text-xs text-[var(--muted-foreground)] flex items-center gap-1.5 mt-0.5 flex-wrap">
+            <span>📍 ${d.location}</span>
+            <span>&bull;</span>
+            <span class="text-[var(--foreground)] font-semibold">$${d.price} USD</span>
+            <span>&bull;</span>
+            <span>📅 ${d.date}</span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] mb-1.5">7 Aspect Scores</div>
+          <div class="space-y-1 text-xs">
+            ${[
+              ['Value for Money', d.value],
+              ['Room Quality & Size', d.rooms],
+              ['Location', d.location_r],
+              ['Cleanliness & Hygiene', d.cleanliness],
+              ['Front Desk / Check-in', d.front_desk],
+              ['Service', d.service],
+              ['Business Center & WiFi', d.business]
+            ].map(([label, val]) => `
+              <div class="flex items-center justify-between p-1 px-2 rounded bg-[var(--background)] border border-[var(--border)]">
+                <span class="text-[var(--foreground)] font-medium">${label}</span>
+                <span class="font-mono font-semibold">${renderStar(val)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        ${hasMissing ? `
+          <div class="mb-3 p-2 rounded-lg bg-rose-500/10 border border-rose-500/20 text-rose-400 text-xs">
+            ⚠️ <strong>Paper Flaw:</strong> Contains <code>-1</code> unrated aspects. Nassar et al. (2020) <strong>discarded</strong> this user interaction entirely!
+          </div>
+        ` : `
+          <div class="mb-3 p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs">
+            ✓ <strong>Complete Record:</strong> All 7 criteria rated. Retained in the paper's 81k subset.
+          </div>
+        `}
+
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] mb-1 flex items-center justify-between">
+            <span>Raw Review Text</span>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs leading-relaxed text-[var(--foreground)] max-h-52 overflow-y-auto whitespace-pre-wrap">
+${d.review}
+          </div>
+        </div>
+      `;
+    }
+
+    function filterCategory(cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.getAttribute('data-cat') === cat) {
+          btn.className = 'filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] font-medium transition';
+        } else {
+          btn.className = 'filter-btn px-2.5 py-1 text-xs rounded-full bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] font-medium transition';
+        }
+      });
+      renderList();
+      const first = dataset.find(d => cat === 'all' || d.categories.includes(cat));
+      if (first) selectRecord(first.id);
+    }
+
+    renderList();
+    selectRecord(dataset[0].id);
+  </script>
+</body>
+</html>

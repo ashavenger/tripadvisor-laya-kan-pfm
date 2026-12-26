@@ -1,0 +1,22 @@
+{
+  "best_epoch": 5,
+  "test_overall_mae": 0.8109830762997463,
+  "test_mean_aspect_mae": 0.7723688302116546,
+  "aspect_maes": {
+    "Value": 0.8573064716980101,
+    "Rooms": 0.7738794014849378,
+    "Location": 0.6547559375798111,
+    "Cleanliness": 0.6686050594394336,
+    "Front Desk": 0.7801313271221787,
+    "Service": 0.7729369769003526,
+    "Business Service": 0.8989666372568589
+  },
+  "ranking_metrics": {
+    "MAP@10": 0.931720007382798,
+    "MRR@10": 0.8671706263498921,
+    "F1@10": 0.7964513896895541,
+    "FCP": 0.644324658164139
+  },
+  "paper_baseline_overall_mae": 0.7552,
+  "mae_improvement_pct": -7.386530230368953
+}

@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080.4969999999996 1769.1" width="1080.4969999999996" height="1769.1" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="E_TEXT" data-label="Text Processing &amp; ModernBERT">
+  <rect x="40" y="40" width="391.098" height="606.3" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="391.098" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Text Processing &amp; ModernBERT</text>
+</g>
+<g class="subgraph" data-id="E_LIFTER" data-label="RatingLifter (Harmonic Manifold Projection)">
+  <rect x="451.098" y="40" width="581.4029999999998" height="436.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="451.098" y="40" width="581.4029999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="463.098" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">RatingLifter (Harmonic Manifold Projection)</text>
+</g>
+<g class="subgraph" data-id="E_TAB" data-label="Tabular, Item &amp; Temporal Encodings">
+  <rect x="40" y="666.3" width="988.9359999999997" height="493.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="666.3" width="988.9359999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="680.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Tabular, Item &amp; Temporal Encodings</text>
+</g>
+<g class="subgraph" data-id="E_GRAPH" data-label="i-NHSM Item Graph Neighborhood">
+  <rect x="569.9639999999997" y="1207.6999999999998" width="470.5329999999999" height="521.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="569.9639999999997" y="1207.6999999999998" width="470.5329999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="581.9639999999997" y="1221.6999999999998" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">i-NHSM Item Graph Neighborhood</text>
+</g>
+<polyline class="edge" data-from="H_ID" data-to="G_LOOKUP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="564.8489999999998,1058.8 564.8489999999998,1082.8 742.5419999999997,1082.8 742.5419999999997,1251.6999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RAW_TXT" data-to="TOK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,120.9 235.549,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK" data-to="TRUNC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,205.8 235.549,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TRUNC" data-to="M_BERT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,290.70000000000005 235.549,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M_BERT" data-to="POOL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,375.6 235.549,423.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="POOL" data-to="B_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,460.5 235.549,508.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B_PROJ" data-to="T_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="235.549,545.4 235.549,593.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_IN" data-to="FOURIER" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="798.6264999999999,120.9 798.6264999999999,144.9 652.5749999999999,144.9 652.5749999999999,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_IN" data-to="CAT_LIFT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="798.6264999999999,120.9 798.6264999999999,144.9 829.5419999999999,144.9 829.5419999999999,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RBF" data-to="CAT_LIFT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="900.3649999999999,205.8 900.3649999999999,229.8 829.5419999999999,229.8 829.5419999999999,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FOURIER" data-to="CAT_LIFT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="652.5749999999999,205.8 652.5749999999999,229.8 829.5419999999999,229.8 829.5419999999999,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CAT_LIFT" data-to="MLP_LIFT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="829.5419999999999,290.70000000000005 829.5419999999999,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MLP_LIFT" data-to="LIFT_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="829.5419999999999,375.6 829.5419999999999,423.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_ID" data-to="H_EMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="564.8489999999998,1058.8 564.8489999999998,1082.8 564.8489999999997,1082.8 564.8489999999997,1106.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_ID" data-to="H_BIAS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="564.8489999999998,1058.8 564.8489999999998,1082.8 212.57799999999995,1082.8 212.57799999999995,1106.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C_ID" data-to="C_EMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="213.31899999999987,747.1999999999999 213.3189999999999,795.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PRICE" data-to="P_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="858.2104999999998,747.1999999999999 858.2104999999997,795.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TIME" data-to="T_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.0614999999998,747.1999999999999 537.0614999999998,795.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C_EMB" data-to="CAT_PERS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="213.3189999999999,832.0999999999999 213.3189999999999,856.0999999999999 537.0614999999998,856.0999999999999 537.0614999999998,880.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_MLP" data-to="CAT_PERS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="858.2104999999997,832.0999999999999 858.2104999999997,856.0999999999999 537.0614999999998,856.0999999999999 537.0614999999998,880.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="T_MLP" data-to="CAT_PERS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.0614999999998,832.0999999999999 537.0614999999998,856.0999999999999 537.0614999999998,856.0999999999999 537.0614999999998,880.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CAT_PERS" data-to="PERS_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.0614999999998,917 537.0614999999998,965" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G_LOOKUP" data-to="G_IDX" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="742.5419999999997,1288.6 742.5419999999997,1312.6 824.1999999999997,1312.6 824.1999999999997,1336.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G_LOOKUP" data-to="topk_weights" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="742.5419999999997,1288.6 742.5419999999997,1312.6 660.8839999999998,1312.6 660.8839999999998,1336.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G_IDX" data-to="G_EMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="824.1999999999997,1373.4999999999998 824.1999999999997,1421.4999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G_EMB" data-to="G_WSUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="824.1999999999997,1458.3999999999999 824.1999999999997,1506.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G_WSUM" data-to="N_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="824.1999999999997,1543.2999999999997 824.1999999999997,1591.2999999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="N_PROJ" data-to="NBR_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="824.1999999999997,1628.1999999999998 824.1999999999997,1676.1999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="RAW_TXT" data-label="Full Review Text" data-shape="rectangle">
+  <rect x="166.409" y="84" width="138.28" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.54899999999998" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Full Review Text</text>
+</g>
+<g class="node" data-id="TOK" data-label="ModernBERT Tokenizer" data-shape="rectangle">
+  <rect x="141.21500000000003" y="168.9" width="188.66799999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.549" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ModernBERT Tokenizer</text>
+</g>
+<g class="node" data-id="TRUNC" data-label="Head+Tail Slicing: Head 384 + Tail 128 = 512 tokens" data-shape="rectangle">
+  <rect x="69.70850000000004" y="253.8" width="331.6809999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.549" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Head+Tail Slicing: Head 384 + Tail 128 = 512 tokens</text>
+</g>
+<g class="node" data-id="M_BERT" data-label="ModernBERT Encoder: 421M Parameters, 1024-dim" data-shape="rectangle">
+  <rect x="66.74450000000004" y="338.70000000000005" width="337.6089999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.549" y="357.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ModernBERT Encoder: 421M Parameters, 1024-dim</text>
+</g>
+<g class="node" data-id="POOL" data-label="&quot;Masked Mean Pooling across active tokens [B, 1024" data-shape="rectangle">
+  <rect x="62.29850000000005" y="423.6" width="346.5009999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.549" y="442.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Masked Mean Pooling across active tokens [B, 1024</text>
+</g>
+<g class="node" data-id="B_PROJ" data-label="bert_proj: Linear(1024, 64) -&gt; LayerNorm(64) -&gt; GELU()" data-shape="rectangle">
+  <rect x="56" y="508.5" width="359.098" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.549" y="526.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">bert_proj: Linear(1024, 64) -&gt; LayerNorm(64) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="T_REP" data-label="&quot;text_rep [B, 64" data-shape="rectangle">
+  <rect x="170.85500000000002" y="593.4" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.54900000000004" y="611.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;text_rep [B, 64</text>
+</g>
+<g class="node" data-id="R_IN" data-label="&quot;Scalar Rating r in [1, 5" data-shape="rectangle">
+  <rect x="715.0369999999998" y="84" width="167.17900000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="798.6264999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Scalar Rating r in [1, 5</text>
+</g>
+<g class="node" data-id="FOURIER" data-label="&quot;8 Fourier Harmonics: sin(r * k*pi/4), cos(r * k*pi/4) [B, 16" data-shape="rectangle">
+  <rect x="467.098" y="168.9" width="370.95399999999984" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="652.5749999999999" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;8 Fourier Harmonics: sin(r * k*pi/4), cos(r * k*pi/4) [B, 16</text>
+</g>
+<g class="node" data-id="RBF" data-label="RBF" data-shape="rectangle">
+  <rect x="866.0519999999999" y="168.9" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="900.3649999999999" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">RBF</text>
+</g>
+<g class="node" data-id="CAT_LIFT" data-label="&quot;Concat [r, RBF_16, Fourier_16" data-shape="rectangle">
+  <rect x="720.7584999999999" y="253.8" width="217.56699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="829.5419999999999" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [r, RBF_16, Fourier_16</text>
+</g>
+<g class="node" data-id="MLP_LIFT" data-label="Lifter MLP: Linear(33, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="642.5829999999999" y="338.70000000000005" width="373.9179999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="829.5419999999998" y="357.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Lifter MLP: Linear(33, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="LIFT_OUT" data-label="&quot;Continuous Rating Vector [B, 64" data-shape="rectangle">
+  <rect x="715.2009999999998" y="423.6" width="228.68199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="829.5419999999998" y="442.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Continuous Rating Vector [B, 64</text>
+</g>
+<g class="node" data-id="H_ID" data-label="Hotel ID" data-shape="rectangle">
+  <rect x="522.0144999999998" y="1021.9" width="85.66900000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="564.8489999999998" y="1040.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hotel ID</text>
+</g>
+<g class="node" data-id="H_EMB" data-label="&quot;hotel_emb: nn.Embedding(num_hotels, 32) -&gt; [B, 32" data-shape="rectangle">
+  <rect x="397.15599999999984" y="1106.8" width="335.38599999999985" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="564.8489999999997" y="1125.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;hotel_emb: nn.Embedding(num_hotels, 32) -&gt; [B, 32</text>
+</g>
+<g class="node" data-id="H_BIAS" data-label="&quot;hotel_bias: nn.Embedding(num_hotels, 1) -&gt; [B, 1" data-shape="rectangle">
+  <rect x="56" y="1106.8" width="313.1559999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="212.57799999999995" y="1125.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;hotel_bias: nn.Embedding(num_hotels, 1) -&gt; [B, 1</text>
+</g>
+<g class="node" data-id="C_ID" data-label="City / Location" data-shape="rectangle">
+  <rect x="151.21849999999986" y="710.3" width="124.20100000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="213.31899999999987" y="728.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">City / Location</text>
+</g>
+<g class="node" data-id="C_EMB" data-label="&quot;city_emb: nn.Embedding(num_cities, 16) -&gt; [B, 16" data-shape="rectangle">
+  <rect x="56" y="795.1999999999999" width="314.6379999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="213.3189999999999" y="813.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;city_emb: nn.Embedding(num_cities, 16) -&gt; [B, 16</text>
+</g>
+<g class="node" data-id="PRICE" data-label="Price &amp; City Median Ratio" data-shape="rectangle">
+  <rect x="764.9879999999998" y="710.3" width="186.44499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="858.2104999999998" y="728.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Price &amp; City Median Ratio</text>
+</g>
+<g class="node" data-id="P_MLP" data-label="&quot;price_feat_mlp: Linear(2, 16) -&gt; GELU() -&gt; [B, 16" data-shape="rectangle">
+  <rect x="703.4849999999997" y="795.1999999999999" width="309.45099999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="858.2104999999997" y="813.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;price_feat_mlp: Linear(2, 16) -&gt; GELU() -&gt; [B, 16</text>
+</g>
+<g class="node" data-id="TIME" data-label="Sin/Cos Month, DOY, Year Ratio" data-shape="rectangle">
+  <rect x="424.2024999999999" y="710.3" width="225.71799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="537.0614999999998" y="728.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Sin/Cos Month, DOY, Year Ratio</text>
+</g>
+<g class="node" data-id="T_MLP" data-label="&quot;temp_mlp: Linear(5, 16) -&gt; GELU() -&gt; [B, 16" data-shape="rectangle">
+  <rect x="398.6379999999998" y="795.1999999999999" width="276.847" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="537.0614999999998" y="813.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;temp_mlp: Linear(5, 16) -&gt; GELU() -&gt; [B, 16</text>
+</g>
+<g class="node" data-id="CAT_PERS" data-label="&quot;Concat [16 + 16 + 16 = 48" data-shape="rectangle">
+  <rect x="449.7669999999998" y="880.0999999999999" width="174.58900000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="537.0614999999998" y="898.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [16 + 16 + 16 = 48</text>
+</g>
+<g class="node" data-id="PERS_MLP" data-label="&quot;persona_mlp: Linear(48, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; [B, 64" data-shape="rectangle">
+  <rect x="325.6494999999999" y="965" width="422.8239999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="537.0614999999998" y="983.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;persona_mlp: Linear(48, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; [B, 64</text>
+</g>
+<g class="node" data-id="G_LOOKUP" data-label="Graph Lookup: inhsm_neighborhood_graph.pt" data-shape="rectangle">
+  <rect x="585.9639999999997" y="1251.6999999999998" width="313.15599999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="742.5419999999997" y="1270.1499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Graph Lookup: inhsm_neighborhood_graph.pt</text>
+</g>
+<g class="node" data-id="G_IDX" data-label="&quot;topk_indices [B, 10" data-shape="rectangle">
+  <rect x="748.3909999999997" y="1336.6" width="151.618" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="824.1999999999997" y="1355.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;topk_indices [B, 10</text>
+</g>
+<g class="node" data-id="topk_weights" data-label="topk_weights" data-shape="rectangle">
+  <rect x="601.3769999999997" y="1336.6" width="119.01400000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="660.8839999999998" y="1355.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">topk_weights</text>
+</g>
+<g class="node" data-id="G_EMB" data-label="&quot;Gather Neighbor Embeddings: hotel_emb(neighbors) [B, 10, 32" data-shape="rectangle">
+  <rect x="623.9029999999998" y="1421.4999999999998" width="400.59399999999977" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="824.1999999999997" y="1439.9499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Gather Neighbor Embeddings: hotel_emb(neighbors) [B, 10, 32</text>
+</g>
+<g class="node" data-id="G_WSUM" data-label="&quot;Weighted Sum over 10 Neighbors: sum(w_k * e_k) [B, 32" data-shape="rectangle">
+  <rect x="642.4279999999998" y="1506.3999999999999" width="363.54399999999987" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="824.1999999999997" y="1524.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Weighted Sum over 10 Neighbors: sum(w_k * e_k) [B, 32</text>
+</g>
+<g class="node" data-id="N_PROJ" data-label="nbr_proj: Linear(32, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="642.4279999999998" y="1591.2999999999997" width="363.5439999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="824.1999999999997" y="1609.7499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">nbr_proj: Linear(32, 64) -&gt; LN -&gt; GELU -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="NBR_REP" data-label="&quot;nbr_rep [B, 64" data-shape="rectangle">
+  <rect x="759.5059999999997" y="1676.1999999999998" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="824.1999999999997" y="1694.6499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;nbr_rep [B, 64</text>
+</g>
+</svg>

@@ -1,0 +1,633 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4626.116166666666 2830.3" width="4626.116166666666" height="2830.3" style="--bg:#1F1F1F;--fg:#CCCCCC;--line:#CCCCCC;--accent:#0078D4;--muted:#CCCCCCCC;--surface:#181818;--border:#CCCCCC;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="S1" data-label="Stage 1: Raw Ingestion &amp; Leak-Free Feature Context">
+  <rect x="2019.12" y="40" width="2322.996166666666" height="693.4000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2019.12" y="40" width="2322.996166666666" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2031.12" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Stage 1: Raw Ingestion &amp; Leak-Free Feature Context</text>
+<g class="subgraph" data-id="S1_SUB" data-label="Bayesian Priors (Shrinkage K=2.0)">
+  <rect x="2069.12" y="458.70000000000005" width="499.2839999999997" height="210.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2069.12" y="458.70000000000005" width="499.2839999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2081.12" y="472.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Bayesian Priors (Shrinkage K=2.0)</text>
+</g>
+<g class="subgraph" data-id="S1_HIST" data-label="Strict Causal Temporal History">
+  <rect x="2968.785166666666" y="84" width="1196.6909999999998" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2968.785166666666" y="84" width="1196.6909999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2980.785166666666" y="98" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Strict Causal Temporal History</text>
+</g>
+<g class="subgraph" data-id="S1_CF" data-label="Collaborative Filtering Signal">
+  <rect x="4185.476166666665" y="228.9" width="140.64" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="4185.476166666665" y="228.9" width="140.64" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="4197.476166666665" y="242.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Collaborative Filtering Signal</text>
+</g>
+</g>
+<g class="subgraph" data-id="S2" data-label="Stage 2: Low-Level Embeddings &amp; Encodings">
+  <rect x="40" y="1945.2" width="3167.4049999999993" height="845.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="1945.2" width="3167.4049999999993" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="1959.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Stage 2: Low-Level Embeddings &amp; Encodings</text>
+<g class="subgraph" data-id="E_TEXT" data-label="Text Processing &amp; ModernBERT">
+  <rect x="56" y="1989.2" width="2036.3699999999997" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="56" y="1989.2" width="2036.3699999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="68" y="2003.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Text Processing &amp; ModernBERT</text>
+</g>
+<g class="subgraph" data-id="E_LIFTER" data-label="RatingLifter (Harmonic Manifold)">
+  <rect x="56" y="2106.1" width="1260.417" height="161.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="56" y="2106.1" width="1260.417" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="68" y="2120.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">RatingLifter (Harmonic Manifold)</text>
+</g>
+<g class="subgraph" data-id="E_TAB" data-label="Tabular &amp; Item Embeddings">
+  <rect x="56" y="2287.9" width="1214.475" height="341.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="56" y="2287.9" width="1214.475" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="68" y="2301.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Tabular &amp; Item Embeddings</text>
+</g>
+<g class="subgraph" data-id="E_GRAPH" data-label="i-NHSM Item Graph Aggregation">
+  <rect x="1290.475" y="2677.4" width="1900.9299999999994" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1290.475" y="2677.4" width="1900.9299999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1302.475" y="2691.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">i-NHSM Item Graph Aggregation</text>
+</g>
+</g>
+<g class="subgraph" data-id="S3" data-label="Stage 3: Feature Interaction Branches">
+  <rect x="40" y="753.4000000000001" width="3216.305" height="576.175" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="753.4000000000001" width="3216.305" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="767.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Stage 3: Feature Interaction Branches</text>
+<g class="subgraph" data-id="B_ASP" data-label="Aspect Cross-Attention Branch">
+  <rect x="422.5009999999999" y="797.4000000000001" width="1722.638" height="168.025" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="422.5009999999999" y="797.4000000000001" width="1722.638" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="434.5009999999999" y="811.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Aspect Cross-Attention Branch</text>
+</g>
+<g class="subgraph" data-id="B_HOTEL" data-label="Hotel Representation Fusion">
+  <rect x="2165.1389999999997" y="1013.4250000000001" width="1075.166" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2165.1389999999997" y="1013.4250000000001" width="1075.166" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2177.1389999999997" y="1027.4250000000002" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Hotel Representation Fusion</text>
+</g>
+<g class="subgraph" data-id="B_USER" data-label="User Attention &amp; History Aggregation">
+  <rect x="422.5009999999999" y="1130.325" width="1905.6649999999997" height="183.25" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="422.5009999999999" y="1130.325" width="1905.6649999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="434.5009999999999" y="1144.325" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">User Attention &amp; History Aggregation</text>
+</g>
+<g class="subgraph" data-id="B_KAN" data-label="Spline Kolmogorov-Arnold Network (KAN)">
+  <rect x="2348.1659999999997" y="1130.325" width="805.8949999999999" height="161.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2348.1659999999997" y="1130.325" width="805.8949999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2360.1659999999997" y="1144.325" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Spline Kolmogorov-Arnold Network (KAN)</text>
+</g>
+</g>
+<g class="subgraph" data-id="S4" data-label="Stage 4: Factorization Machine &amp; Core Fusion">
+  <rect x="40" y="40" width="1959.12" height="660.0999999999999" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="1959.12" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Stage 4: Factorization Machine &amp; Core Fusion</text>
+<g class="subgraph" data-id="PFM_BLOCK" data-label="Pairwise Factorization Machine (PFM) across 6 Fields">
+  <rect x="56" y="84" width="1008.477" height="421.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="56" y="84" width="1008.477" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="68" y="98" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Pairwise Factorization Machine (PFM) across 6 Fields</text>
+</g>
+<g class="subgraph" data-id="FUSION_BLOCK" data-label="Deep Latent Fusion">
+  <rect x="1084.4769999999999" y="553.4" width="898.6429999999999" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1084.4769999999999" y="553.4" width="898.6429999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1096.4769999999999" y="567.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Deep Latent Fusion</text>
+</g>
+</g>
+<g class="subgraph" data-id="S5" data-label="Stage 5: Dual Hurdle Gating &amp; Strictly Proper Losses">
+  <rect x="40" y="1349.575" width="3433.2599999999993" height="575.625" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="1349.575" width="3433.2599999999993" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="1363.575" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Stage 5: Dual Hurdle Gating &amp; Strictly Proper Losses</text>
+<g class="subgraph" data-id="HURDLE_GATE" data-label="Hurdle Gate (Disaster / Dissatisfaction)">
+  <rect x="993.232" y="1393.575" width="925.9369999999998" height="111.125" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="993.232" y="1393.575" width="925.9369999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1005.232" y="1407.575" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Hurdle Gate (Disaster / Dissatisfaction)</text>
+</g>
+<g class="subgraph" data-id="STAR_ANCHORS" data-label="Learned Star Anchors &amp; Manifold Cosine Softmax">
+  <rect x="56" y="1597.6" width="1383.4229999999998" height="218.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="56" y="1597.6" width="1383.4229999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="68" y="1611.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Learned Star Anchors &amp; Manifold Cosine Softmax</text>
+</g>
+<g class="subgraph" data-id="POINT_PREDS" data-label="Bayes-Optimal Point Predictions">
+  <rect x="1483.4229999999998" y="1613.15" width="293.28599999999994" height="187.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1483.4229999999998" y="1613.15" width="293.28599999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1495.4229999999998" y="1627.15" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Bayes-Optimal Point Predictions</text>
+</g>
+<g class="subgraph" data-id="AUX_HEAD" data-label="Auxiliary Head">
+  <rect x="1960.1689999999999" y="1400.6875" width="624.8019999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1960.1689999999999" y="1400.6875" width="624.8019999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1972.1689999999999" y="1414.6875" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Auxiliary Head</text>
+</g>
+<g class="subgraph" data-id="LOSS_FORMULA" data-label="Strictly Proper Multi-Objective Loss">
+  <rect x="2604.9709999999995" y="1552.7" width="852.289" height="308.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2604.9709999999995" y="1552.7" width="852.289" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2616.9709999999995" y="1566.7" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Strictly Proper Multi-Objective Loss</text>
+</g>
+</g>
+<polyline class="edge" data-from="FC" data-to="GMU" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2654.8712499999997,630.125 2654.8712499999997,681.4000000000001 2035.12,681.4000000000001 2035.12,733.4000000000001 4362.116166666666,733.4000000000001 4362.116166666666,538.0500000000001 16,538.0500000000001 50,538.0500000000001 4362.116166666666,538.0500000000001 4362.116166666666,578.0500000000001 2085.12,578.0500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FC" data-to="LOO_H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2713.3384999999994,630.125 2713.3384999999994,693.4000000000001 2047.12,693.4000000000001 2047.12,733.4000000000001 20,733.4000000000001 20,594.95 28,594.95 50,594.95 20,594.95 20,633.85 2085.12,633.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FC" data-to="LOO_A" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2771.8057499999995,630.125 2771.8057499999995,705.4000000000001 2415.4628749999997,705.4000000000001 2415.4628749999997,733.4000000000001 4374.116166666666,733.4000000000001 4374.116166666666,665.4000000000001 396.3428749999998,665.4000000000001 40,665.4000000000001 40,481.15000000000003 50,481.15000000000003 4374.116166666666,481.15000000000003 4374.116166666666,521.1500000000001 2085.12,521.1500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CLEAN_TR" data-to="U_HIST" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2782.896833333333,417.6000000000001 2782.896833333333,422.70000000000005 2958.785166666666,422.70000000000005 2958.785166666666,733.4000000000001 8,733.4000000000001 8,106.45 939.6651666666662,106.45 949.6651666666662,106.45 8,106.45 8,146.45 2984.785166666666,146.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HIST_FEATS" data-to="CF_SIG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="4060.3291666666655,172.9 4060.3291666666655,219.125 4255.796166666665,219.125 4255.796166666665,265.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_ID" data-to="GRAPH_LOOKUP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="157.669,2378.8 1270.475,2378.8 -4,2378.8 -4,433.6 1240.475,433.6 1240.475,794.6500000000001 1250.475,794.6500000000001 -4,794.6500000000001 -4,2739.85 1306.475,2739.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOO_A" data-to="LIFT_ASP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2318.7619999999997,539.6 2318.7619999999997,694.0562500000001 592.4854999999999,694.0562500000001 592.4854999999999,848.5125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_EMB" data-to="H_COMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="489.18499999999995,2408.25 1270.475,2408.25 -16,2408.25 -16,1085.875 2193.1389999999997,1085.875 2193.1389999999997,1085.1000000000001 2205.1389999999997,1085.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_BIAS" data-to="H_COMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="485.727,2344.2000000000003 1270.475,2344.2000000000003 4410.116166666666,2344.2000000000003 4410.116166666666,1075.875 2205.1389999999997,1075.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ASP_POOL" data-to="H_COMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2129.1389999999997,887.4125 2145.1389999999997,887.4125 -28,874.075 -28,120.67500000000001 2115.1389999999997,120.67500000000001 2115.1389999999997,312.475 2125.1389999999997,312.475 -28,312.475 -28,1065.875 2193.1389999999997,1065.875 2193.1389999999997,1066.65 2205.1389999999997,1066.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HIST_FEATS" data-to="U_HIST_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="4060.3291666666655,172.9 4060.3291666666655,219.125 684.3694999999999,219.125 684.3694999999999,1181.6875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PERS_MLP" data-to="U_FINAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1254.475,2530.05 1270.475,2530.05 -40,2530.05 -40,1174.625 2035.6279999999997,1174.625 2035.6279999999997,1193.9875 2071.6279999999997,1193.9875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOO_A" data-to="KAN_RESCALE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2318.7619999999997,539.6 2318.7619999999997,694.0562500000001 2441.0865,694.0562500000001 2441.0865,1205.275" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CF_SIG" data-to="CF_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="4310.116166666666,283.80000000000007 4326.116166666666,283.80000000000007 -52,291.35 -52,797.4000000000001 229.25049999999996,797.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_FINAL" data-to="V_U" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2312.1659999999997,1193.9875 2328.1659999999997,1193.9875 4446.116166666666,1186.625 4446.116166666666,211.35 73.48200000000003,211.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_REP" data-to="V_H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3224.3049999999994,1069.7250000000001 3240.3049999999994,1069.7250000000001 -64,1069.7250000000001 -64,283.8 73.48200000000003,283.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NBR_REP" data-to="V_CF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3175.4049999999993,2733.7000000000003 3191.4049999999993,2733.7000000000003 4458.116166666666,2733.7000000000003 4458.116166666666,341.15 72,341.15" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="T_REP" data-to="V_T" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2076.37,2045.5 2092.37,2045.5 -76,2045.5 -76,399.15000000000003 75.70500000000001,399.15000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="K_REP" data-to="V_K" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3138.0609999999997,1223.7250000000001 3154.0609999999997,1223.7250000000001 4470.116166666666,1225.2250000000001 4470.116166666666,470.95 75.70500000000001,470.95" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CF_S_REP" data-to="V_S" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="206.9448333333333,905.8625000000001 206.9448333333333,1329.575 -88,1329.575 -88,154.45 73.48200000000003,154.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PFM_OUT" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1048.4769999999999,308.7 1064.4769999999999,308.7 4482.116166666666,308.7 4482.116166666666,268.7 1034.4769999999999,268.7 1034.4769999999999,572.75 1044.4769999999999,572.75 4482.116166666666,572.75 4482.116166666666,612.75 1124.4769999999999,612.75 1124.4769999999999,624.625 1148.4769999999999,624.625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_BIAS" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="485.727,2356.5 1270.475,2356.5 -100,2356.5 -100,622.75 1112.4769999999999,622.75 1112.4769999999999,629.2375 1148.4769999999999,629.2375" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_FINAL" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2312.1659999999997,1206.2875 2328.1659999999997,1206.2875 4494.116166666666,1198.925 4494.116166666666,633.85 1148.4769999999999,633.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_REP" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3224.3049999999994,1082.025 3240.3049999999994,1082.025 -112,1082.025 -112,642.75 1112.4769999999999,642.75 1112.4769999999999,638.4625 1148.4769999999999,638.4625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="T_REP" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2076.37,2057.8 2092.37,2057.8 4506.116166666666,2057.8 4506.116166666666,652.75 1124.4769999999999,652.75 1124.4769999999999,643.075 1148.4769999999999,643.075" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CF_S_REP" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="251.55616666666663,905.8625000000001 251.55616666666663,1329.575 -124,1329.575 -124,662.75 1136.4769999999999,662.75 1136.4769999999999,647.6875 1148.4769999999999,647.6875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NBR_REP" data-to="FUSE_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3175.4049999999993,2746 3191.4049999999993,2746 4518.116166666666,2746 4518.116166666666,602.75 1136.4769999999999,602.75 1136.4769999999999,620.0125 1148.4769999999999,620.0125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FUSED" data-to="H_GATE_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1841.7464999999997,652.3 1841.7464999999997,741.4000000000001 1178.0365,741.4000000000001 1178.0365,1448.24375" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FUSED" data-to="R_Q_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1841.7464999999997,652.3 1841.7464999999997,741.4000000000001 307.12399999999997,741.4000000000001 307.12399999999997,1690.275" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_LOW" data-to="PROBS_5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1748.8139999999999,1478.03125 1748.8139999999999,1761.85 1866.4389999999996,1761.85 1866.4389999999996,1816.3000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SOFTMAX_SPLIT" data-to="PROBS_5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1313.1574999999998,1707.3999999999999 1313.1574999999998,1761.85 1866.4389999999996,1761.85 1866.4389999999996,1816.3000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROBS_5" data-to="P_MED" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1839.9832857142853,1853.2 1839.9832857142853,1885.2 1461.4229999999998,1885.2 1461.4229999999998,1925.2 -160,1925.2 -160,334.475 1421.4229999999998,334.475 1443.4229999999998,334.475 -160,334.475 -160,1680.5 1499.4229999999998,1680.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROBS_5" data-to="P_EV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1857.6204285714282,1853.2 1857.6204285714282,1897.2 1473.4229999999998,1897.2 1473.4229999999998,1925.2 4554.116166666666,1925.2 4554.116166666666,408.275 1433.4229999999998,408.275 1443.4229999999998,408.275 4554.116166666666,408.275 4554.116166666666,1745.625 1499.4229999999998,1745.625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FUSED" data-to="ASP_CLS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1841.7464999999997,652.3 1841.7464999999997,741.4000000000001 2166.4624999999996,741.4000000000001 2166.4624999999996,1441.13125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROBS_5" data-to="NLL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1910.5318571428568,1853.2 1910.5318571428568,1885.2 2269.0699999999997,1885.2 2269.0699999999997,1925.2 4566.116166666666,1925.2 4566.116166666666,535.625 2229.0699999999997,535.625 2227.0699999999997,535.625 2227.0699999999997,330.475 2564.9709999999995,330.475 4566.116166666666,330.475 4566.116166666666,1672.0499999999997 2699.5169999999994,1672.0499999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROBS_5" data-to="RPS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1892.894714285714,1853.2 1892.894714285714,1897.2 1925.031857142857,1897.2 1925.031857142857,1925.2 -184,1925.2 -184,547.625 1885.031857142857,547.625 2239.0699999999997,547.625 2239.0699999999997,403.82500000000005 2564.9709999999995,403.82500000000005 -184,403.82500000000005 -184,1745.625 2683.5854999999997,1745.625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_LOGIT" data-to="GATE_BCE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1546.4589999999998,1476.4 1558.4589999999998,1476.4 1558.4589999999998,1484.4750000000001 1919.1689999999999,1484.4750000000001 4578.116166666666,1484.4750000000001 4578.116166666666,134.9 1898.1689999999999,134.9 1898.1689999999999,477.175 2564.9709999999995,477.175 4578.116166666666,477.175 4578.116166666666,1834.75 2662.4669999999996,1834.75" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ASP_LOGITS" data-to="ASP_CE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2568.9709999999995,1466.6937500000001 2584.9709999999995,1466.6937500000001 -196,1463.1375 -196,113.5625 2554.9709999999995,113.5625 2554.9709999999995,265.57500000000005 2564.9709999999995,265.57500000000005 -196,265.57500000000005 -196,1615.15 2620.9709999999995,1615.15" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RAW_TR" data-to="FILT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2748.117666666666,172.9 2748.117666666666,265.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FILT" data-to="CLEAN_TR" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2748.117666666666,302.25000000000006 2748.117666666666,380.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CLEAN_TR" data-to="FC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2713.3385,417.6000000000001 2713.3384999999994,593.225" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_HIST" data-to="HIST_FILTER" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3275.711166666666,146.45 3323.711166666666,146.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HIST_FILTER" data-to="HIST_SLICER" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3687.996166666666,146.45 3735.996166666666,146.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HIST_SLICER" data-to="HIST_FEATS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3923.1821666666656,154.45 3971.1821666666656,154.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RAW_TXT" data-to="TOK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="210.28,2051.65 258.28,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TOK" data-to="TRUNC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="446.948,2051.65 494.948,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TRUNC" data-to="BERT_ENC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="856.2689999999999,2051.65 904.2689999999999,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BERT_ENC" data-to="POOL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1222.6119999999999,2051.65 1270.6119999999999,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="POOL" data-to="B_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1491.8839999999998,2051.65 1539.8839999999998,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B_PROJ" data-to="T_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1898.9819999999997,2051.65 1946.9819999999997,2051.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_IN" data-to="FOURIER" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="239.17900000000003,2194.85 251.17900000000003,2194.85 251.17900000000003,2168.5499999999997 287.17900000000003,2168.5499999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_IN" data-to="R_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="239.17900000000003,2207.15 251.17900000000003,2207.15 251.17900000000003,2233.45 341.272,2233.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_CAT" data-to="L_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="569.954,2233.45 672.0469999999999,2233.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="L_MLP" data-to="LIFTED" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1092.648,2233.45 1140.648,2233.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_ID" data-to="H_EMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="157.669,2388.025 169.669,2388.025 169.669,2408.25 205.669,2408.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_ID" data-to="H_BIAS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="157.669,2369.5750000000003 169.669,2369.5750000000003 169.669,2350.35 212.58500000000004,2350.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C_ID" data-to="C_EMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="297.71799999999996,2465.15 345.71799999999996,2465.15" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PRICE" data-to="P_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="297.71799999999996,2530.05 348.3114999999999,2530.05" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TEMP" data-to="T_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="297.71799999999996,2594.9500000000003 364.61349999999993,2594.9500000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C_EMB" data-to="PERS_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="612.9319999999998,2465.15 624.9319999999998,2465.15 624.9319999999998,2520.8250000000003 660.9319999999998,2520.8250000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P_MLP" data-to="PERS_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="610.3384999999998,2530.05 660.9319999999998,2530.05" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="T_MLP" data-to="PERS_CAT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="594.0364999999999,2594.9500000000003 624.9319999999998,2594.9500000000003 624.9319999999998,2539.275 660.9319999999998,2539.275" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PERS_CAT" data-to="PERS_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="835.5209999999998,2530.05 883.5209999999998,2530.05" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GRAPH_LOOKUP" data-to="NBR_EMBS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1778.9459999999997,2739.85 1826.9459999999997,2739.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NBR_EMBS" data-to="NBR_W_SUM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2094.901,2739.85 2142.901,2739.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NBR_W_SUM" data-to="NBR_PROJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2506.4449999999997,2739.85 2554.4449999999997,2739.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NBR_PROJ" data-to="NBR_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2998.0169999999994,2739.85 3046.0169999999994,2739.85" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CF_PROJ" data-to="CF_S_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="229.25049999999996,834.3000000000001 229.25049999999996,868.9625000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LIFT_ASP" data-to="ADD_ID" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="746.4699999999998,866.9625 794.4699999999998,866.9625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADD_ID" data-to="MHA" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="882.3619999999999,867.9250000000001 894.3619999999999,867.9250000000001 894.3619999999999,866.9625000000001 930.3619999999999,866.9625000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADD_ID" data-to="RES_NORM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="882.3619999999999,880.2250000000001 894.3619999999999,880.2250000000001 894.3619999999999,888.3000000000001 1185.8639999999998,888.3000000000001 1185.8639999999998,880.2250000000001 1221.8639999999998,880.2250000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MHA" data-to="RES_NORM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1173.8639999999998,866.9625000000001 1185.8639999999998,866.9625000000001 1185.8639999999998,867.9250000000001 1221.8639999999998,867.9250000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RES_NORM" data-to="ASP_MEAN" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1417.9419999999998,874.075 1465.9419999999998,874.075" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ASP_MEAN" data-to="ASP_POOL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1714.6309999999999,887.4125 1762.6309999999999,887.4125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_COMB" data-to="H_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2596.8409999999994,1075.875 2644.8409999999994,1075.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_MLP" data-to="H_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3060.2549999999997,1075.875 3108.2549999999997,1075.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_HIST_MLP" data-to="ATTN_SCORES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="930.2379999999998,1206.2875000000001 942.2379999999998,1206.2875000000001 942.2379999999998,1214.8625 978.2379999999998,1214.8625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ATTN_SCORES" data-to="U_ATTN_W" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1116.5179999999998,1216.3625 1164.5179999999998,1216.3625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_ATTN_W" data-to="U_AGG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1388.0129999999997,1223.7250000000001 1400.0129999999997,1223.7250000000001 1400.0129999999997,1213.65 1436.0129999999997,1213.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_HIST_MLP" data-to="U_AGG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="930.2379999999998,1193.9875000000002 942.2379999999998,1193.9875000000002 942.2379999999998,1192.775 1400.0129999999997,1192.775 1400.0129999999997,1201.3500000000001 1436.0129999999997,1201.3500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U_AGG" data-to="COLD_DROP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1653.5799999999997,1214.8625 1701.5799999999997,1214.8625" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="COLD_DROP" data-to="U_FINAL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2023.6279999999997,1214.8625 2035.6279999999997,1214.8625 2035.6279999999997,1206.2875 2071.6279999999997,1206.2875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_RESCALE" data-to="KAN_BASE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2518.0069999999996,1229.875 2530.0069999999996,1229.875 2530.0069999999996,1268.4 2566.0069999999996,1268.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_RESCALE" data-to="KAN_SPLINE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2518.0069999999996,1217.575 2530.0069999999996,1217.575 2530.0069999999996,1200.1375 2567.4889999999996,1200.1375" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_BASE" data-to="K_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2839.1489999999994,1268.4 2851.1489999999994,1268.4 2851.1489999999994,1229.875 2887.1489999999994,1229.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="KAN_SPLINE" data-to="K_REP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2837.6669999999995,1200.1375 2851.1489999999994,1200.1375 2851.1489999999994,1217.575 2887.1489999999994,1217.575" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_U" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="155.21900000000002,229.79999999999998 155.21900000000002,260.025 414.858,260.025 414.858,290.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_H" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.95600000000002,283.8 250.43800000000005,283.8 250.43800000000005,306.0642857142857 286.43800000000005,306.0642857142857" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_CF" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="238.43800000000005,341.15 250.43800000000005,341.15 250.43800000000005,311.3357142857143 286.43800000000005,311.3357142857143" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_T" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="234.73300000000003,399.15000000000003 262.43800000000005,399.15000000000003 262.43800000000005,316.6071428571429 286.43800000000005,316.6071428571429" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_K" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="234.73300000000003,470.95 274.43800000000005,470.95 274.43800000000005,321.87857142857143 286.43800000000005,321.87857142857143" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V_S" data-to="STACK_F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="155.21900000000002,172.9 155.21900000000002,260.025 414.858,260.025 414.858,290.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="STACK_F" data-to="PFM_CALC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="543.278,308.7 591.278,308.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PFM_CALC" data-to="PFM_OUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="879.981,308.7 927.981,308.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FUSE_CAT" data-to="FUSE_MLP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1342.3319999999999,629.6750000000001 1390.3319999999999,629.6750000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FUSE_MLP" data-to="FUSED" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1692.3729999999998,629.6750000000001 1740.3729999999998,629.6750000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_GATE_MLP" data-to="H_LOGIT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1346.841,1466.6937500000001 1394.841,1466.6937500000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H_LOGIT" data-to="P_LOW" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1546.4589999999998,1464.1000000000001 1558.4589999999998,1464.1000000000001 1558.4589999999998,1459.58125 1594.4589999999998,1459.58125" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="R_Q_PROJ" data-to="Z_VEC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="542.2479999999999,1720.9499999999998 590.2479999999999,1720.9499999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Z_VEC" data-to="COS_SIM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="815.2249999999999,1737.1749999999997 827.2249999999999,1737.1749999999997 827.2249999999999,1714.875 863.2249999999999,1714.875" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LIFT_STARS" data-to="COS_SIM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="815.2249999999999,1672.05 827.2249999999999,1672.05 827.2249999999999,1702.575 863.2249999999999,1702.575" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="COS_SIM" data-to="SOFTMAX_SPLIT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1154.8919999999998,1696.7250000000001 1202.8919999999998,1696.7250000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ASP_CLS" data-to="ASP_LOGITS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2356.756,1463.1375 2404.756,1463.1375" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NLL" data-to="TOTAL_LOSS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2928.1989999999996,1672.0499999999997 3018.7449999999994,1672.0499999999997 3018.7449999999994,1705.035 3054.7449999999994,1705.035" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RPS" data-to="TOTAL_LOSS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2944.1304999999993,1745.625 3018.7449999999994,1745.625 3018.7449999999994,1712.415 3054.7449999999994,1712.415" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GATE_BCE" data-to="TOTAL_LOSS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2965.2489999999993,1834.75 3030.7449999999994,1834.75 3030.7449999999994,1719.795 3054.7449999999994,1719.795" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ASP_CE" data-to="TOTAL_LOSS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3006.7449999999994,1615.15 3030.7449999999994,1615.15 3030.7449999999994,1697.655 3054.7449999999994,1697.655" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="RAW_TR" data-label="train_temporal.parquet (197k rows)" data-shape="rectangle">
+  <rect x="2627.1076666666663" y="136" width="242.01999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2748.117666666666" y="154.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">train_temporal.parquet (197k rows)</text>
+</g>
+<g class="node" data-id="FILT" data-label="Filter: Rating &gt;= 1.0 &amp; Exclude 'showReview' &amp; Len &gt;= 100 chars" data-shape="rectangle">
+  <rect x="2547.4501666666665" y="265.35" width="401.3349999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2748.1176666666665" y="283.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Filter: Rating &gt;= 1.0 &amp; Exclude &#39;showReview&#39; &amp; Len &gt;= 100 chars</text>
+</g>
+<g class="node" data-id="CLEAN_TR" data-label="160,249 Clean Train Reviews" data-shape="rectangle">
+  <rect x="2643.7801666666664" y="380.70000000000005" width="208.67499999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2748.1176666666665" y="399.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">160,249 Clean Train Reviews</text>
+</g>
+<g class="node" data-id="FC" data-label="FeatureContext (Train Pool Only)" data-shape="rectangle">
+  <rect x="2596.4039999999995" y="593.225" width="233.86899999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2713.3384999999994" y="611.6750000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">FeatureContext (Train Pool Only)</text>
+</g>
+<g class="node" data-id="GMU" data-label="&quot;Global Mean Prior: gmu = y.mean(), gasp[7" data-shape="rectangle">
+  <rect x="2085.12" y="559.6" width="287.221" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2228.7304999999997" y="578.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Global Mean Prior: gmu = y.mean(), gasp[7</text>
+</g>
+<g class="node" data-id="LOO_H" data-label="Leave-One-Out Hotel Prior: mu_i = (ysum - y_i + K*gmu) / (cnt - 1 + K)" data-shape="rectangle">
+  <rect x="2085.12" y="615.4" width="421.3419999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2295.7909999999997" y="633.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Leave-One-Out Hotel Prior: mu_i = (ysum - y_i + K*gmu) / (cnt - 1 + K)</text>
+</g>
+<g class="node" data-id="LOO_A" data-label="Leave-One-Out Aspect Prior: asp_i = (asum - asp_i + K*gasp) / (acnt - 1 + K)" data-shape="rectangle">
+  <rect x="2085.12" y="502.70000000000005" width="467.2839999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2318.7619999999997" y="521.1500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Leave-One-Out Aspect Prior: asp_i = (asum - asp_i + K*gasp) / (acnt - 1 + K)</text>
+</g>
+<g class="node" data-id="U_HIST" data-label="Per-User Review Sequence sorted by date" data-shape="rectangle">
+  <rect x="2984.785166666666" y="128" width="290.926" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3130.2481666666663" y="146.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Per-User Review Sequence sorted by date</text>
+</g>
+<g class="node" data-id="HIST_FILTER" data-label="Filter: date &lt; current_date AND hotel_id != current_hotel" data-shape="rectangle">
+  <rect x="3323.711166666666" y="128" width="364.28499999999985" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3505.853666666666" y="146.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Filter: date &lt; current_date AND hotel_id != current_hotel</text>
+</g>
+<g class="node" data-id="HIST_SLICER" data-label="Take latest M=10 reviews" data-shape="rectangle">
+  <rect x="3735.996166666666" y="128" width="187.18599999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3829.5891666666657" y="146.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Take latest M=10 reviews</text>
+</g>
+<g class="node" data-id="HIST_FEATS" data-label="&quot;History Tensor [B, 10, 9" data-shape="rectangle">
+  <rect x="3971.1821666666656" y="136" width="178.29399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="4060.3291666666655" y="154.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;History Tensor [B, 10, 9</text>
+</g>
+<g class="node" data-id="CF_SIG" data-label="&quot;cf_sig [B, 3" data-shape="rectangle">
+  <rect x="4201.476166666665" y="265.35" width="108.64" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="4255.796166666665" y="283.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_sig [B, 3</text>
+</g>
+<g class="node" data-id="RAW_TXT" data-label="Full Review Text" data-shape="rectangle">
+  <rect x="72" y="2033.2" width="138.28" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="141.14" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Full Review Text</text>
+</g>
+<g class="node" data-id="TOK" data-label="ModernBERT Tokenizer" data-shape="rectangle">
+  <rect x="258.28" y="2033.2" width="188.66799999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.6139999999999" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ModernBERT Tokenizer</text>
+</g>
+<g class="node" data-id="TRUNC" data-label="Head+Tail Truncation (Head 384 + Tail 128 = 512 tokens)" data-shape="rectangle">
+  <rect x="494.948" y="2033.2" width="361.3209999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="675.6084999999999" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Head+Tail Truncation (Head 384 + Tail 128 = 512 tokens)</text>
+</g>
+<g class="node" data-id="BERT_ENC" data-label="ModernBERT Encoder (421M Params, 1024-dim)" data-shape="rectangle">
+  <rect x="904.2689999999999" y="2033.2" width="318.34299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1063.4405" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ModernBERT Encoder (421M Params, 1024-dim)</text>
+</g>
+<g class="node" data-id="POOL" data-label="&quot;Masked Mean Pooling [B, 1024" data-shape="rectangle">
+  <rect x="1270.6119999999999" y="2033.2" width="221.27199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1381.2479999999998" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Masked Mean Pooling [B, 1024</text>
+</g>
+<g class="node" data-id="B_PROJ" data-label="bert_proj: Linear(1024, 64) -&gt; LayerNorm(64) -&gt; GELU()" data-shape="rectangle">
+  <rect x="1539.8839999999998" y="2033.2" width="359.098" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1719.4329999999998" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">bert_proj: Linear(1024, 64) -&gt; LayerNorm(64) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="T_REP" data-label="&quot;text_rep [B, 64" data-shape="rectangle">
+  <rect x="1946.9819999999997" y="2033.2" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2011.6759999999997" y="2051.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;text_rep [B, 64</text>
+</g>
+<g class="node" data-id="R_IN" data-label="&quot;Scalar Rating r in [1, 5" data-shape="rectangle">
+  <rect x="72" y="2182.5499999999997" width="167.17900000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.58950000000002" y="2200.9999999999995" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Scalar Rating r in [1, 5</text>
+</g>
+<g class="node" data-id="FOURIER" data-label="8 Fourier Harmonics: sin(r * k*pi/4), cos(r * k*pi/4)" data-shape="rectangle">
+  <rect x="287.17900000000003" y="2150.1" width="336.8679999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="455.61299999999994" y="2168.5499999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">8 Fourier Harmonics: sin(r * k*pi/4), cos(r * k*pi/4)</text>
+</g>
+<g class="node" data-id="R_CAT" data-label="&quot;Concat [r, RBF_16, sin_8, cos_8" data-shape="rectangle">
+  <rect x="341.272" y="2215" width="228.68199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="455.61299999999994" y="2233.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [r, RBF_16, sin_8, cos_8</text>
+</g>
+<g class="node" data-id="L_MLP" data-label="MLP: Linear(33, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="672.0469999999999" y="2215" width="420.601" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="882.3474999999999" y="2233.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MLP: Linear(33, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="LIFTED" data-label="&quot;Rating Vector [B, 64" data-shape="rectangle">
+  <rect x="1140.648" y="2215" width="159.769" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1220.5324999999998" y="2233.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Rating Vector [B, 64</text>
+</g>
+<g class="node" data-id="H_ID" data-label="Hotel ID" data-shape="rectangle">
+  <rect x="72" y="2360.35" width="85.66900000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="114.8345" y="2378.7999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hotel ID</text>
+</g>
+<g class="node" data-id="H_EMB" data-label="hotel_emb: nn.Embedding(num_hotels, 32)" data-shape="rectangle">
+  <rect x="205.669" y="2389.8" width="283.51599999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="347.427" y="2408.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hotel_emb: nn.Embedding(num_hotels, 32)</text>
+</g>
+<g class="node" data-id="H_BIAS" data-label="hotel_bias: nn.Embedding(num_hotels, 1)" data-shape="rectangle">
+  <rect x="212.58500000000004" y="2331.9" width="273.14199999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="349.156" y="2350.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hotel_bias: nn.Embedding(num_hotels, 1)</text>
+</g>
+<g class="node" data-id="C_ID" data-label="City / Location" data-shape="rectangle">
+  <rect x="173.51699999999994" y="2446.7000000000003" width="124.20100000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="235.61749999999995" y="2465.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">City / Location</text>
+</g>
+<g class="node" data-id="C_EMB" data-label="city_emb: nn.Embedding(num_cities, 16)" data-shape="rectangle">
+  <rect x="345.71799999999996" y="2446.7000000000003" width="267.2139999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="479.32499999999993" y="2465.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">city_emb: nn.Embedding(num_cities, 16)</text>
+</g>
+<g class="node" data-id="PRICE" data-label="Log Price &amp; City Median Ratio" data-shape="rectangle">
+  <rect x="85.338" y="2511.6" width="212.37999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="191.52799999999996" y="2530.0499999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Log Price &amp; City Median Ratio</text>
+</g>
+<g class="node" data-id="P_MLP" data-label="price_feat_mlp: Linear(2, 16) -&gt; GELU()" data-shape="rectangle">
+  <rect x="348.3114999999999" y="2511.6" width="262.02699999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="479.3249999999999" y="2530.0499999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">price_feat_mlp: Linear(2, 16) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="TEMP" data-label="Sin/Cos Month, DOY, Year Ratio" data-shape="rectangle">
+  <rect x="72" y="2576.5" width="225.71799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="184.85899999999998" y="2594.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Sin/Cos Month, DOY, Year Ratio</text>
+</g>
+<g class="node" data-id="T_MLP" data-label="temp_mlp: Linear(5, 16) -&gt; GELU()" data-shape="rectangle">
+  <rect x="364.61349999999993" y="2576.5" width="229.423" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="479.32499999999993" y="2594.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">temp_mlp: Linear(5, 16) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="PERS_CAT" data-label="&quot;Concat [16 + 16 + 16 = 48" data-shape="rectangle">
+  <rect x="660.9319999999998" y="2511.6" width="174.58900000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="748.2264999999998" y="2530.0499999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [16 + 16 + 16 = 48</text>
+</g>
+<g class="node" data-id="PERS_MLP" data-label="persona_mlp: Linear(48, 64) -&gt; LayerNorm(64) -&gt; GELU()" data-shape="rectangle">
+  <rect x="883.5209999999998" y="2511.6" width="370.954" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1068.9979999999998" y="2530.0499999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">persona_mlp: Linear(48, 64) -&gt; LayerNorm(64) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="GRAPH_LOOKUP" data-label="Graph Lookup: Top-10 Neighbors &amp; Weights from inhsm_similarity_matrix.pt" data-shape="rectangle">
+  <rect x="1306.475" y="2721.4" width="472.4709999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1542.7104999999997" y="2739.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Graph Lookup: Top-10 Neighbors &amp; Weights from inhsm_similarity_matrix.pt</text>
+</g>
+<g class="node" data-id="NBR_EMBS" data-label="&quot;Gather Neighbor Embeddings [B, 10, 32" data-shape="rectangle">
+  <rect x="1826.9459999999997" y="2721.4" width="267.9549999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1960.9234999999996" y="2739.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Gather Neighbor Embeddings [B, 10, 32</text>
+</g>
+<g class="node" data-id="NBR_W_SUM" data-label="&quot;Weighted Sum over 10 Neighbors: sum(w_k * e_k) [B, 32" data-shape="rectangle">
+  <rect x="2142.901" y="2721.4" width="363.54399999999987" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2324.673" y="2739.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Weighted Sum over 10 Neighbors: sum(w_k * e_k) [B, 32</text>
+</g>
+<g class="node" data-id="NBR_PROJ" data-label="nbr_proj: Linear(32, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="2554.4449999999997" y="2721.4" width="443.5719999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2776.2309999999998" y="2739.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">nbr_proj: Linear(32, 64) -&gt; LayerNorm(64) -&gt; GELU() -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="NBR_REP" data-label="&quot;nbr_rep [B, 64" data-shape="rectangle">
+  <rect x="3046.0169999999994" y="2721.4" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3110.7109999999993" y="2739.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;nbr_rep [B, 64</text>
+</g>
+<g class="node" data-id="CF_PROJ" data-label="cf_signal_proj: Linear(3, 16) -&gt; GELU -&gt; Linear(16, 64)" data-shape="rectangle">
+  <rect x="56" y="797.4000000000001" width="346.5009999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="229.25049999999996" y="815.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">cf_signal_proj: Linear(3, 16) -&gt; GELU -&gt; Linear(16, 64)</text>
+</g>
+<g class="node" data-id="CF_S_REP" data-label="&quot;cf_s_rep [B, 64" data-shape="rectangle">
+  <rect x="162.33349999999996" y="868.9625000000001" width="133.834" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="229.25049999999996" y="887.4125000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;cf_s_rep [B, 64</text>
+</g>
+<g class="node" data-id="LIFT_ASP" data-label="&quot;Lifter applied to 7 Hotel Aspect Priors [B, 7, 64" data-shape="rectangle">
+  <rect x="438.5009999999999" y="848.5125" width="307.9689999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="592.4854999999999" y="866.9625000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Lifter applied to 7 Hotel Aspect Priors [B, 7, 64</text>
+</g>
+<g class="node" data-id="ASP_ID" data-label="&quot;aspect_id_emb: Learned Parameter [7, 64" data-shape="rectangle">
+  <rect x="438.5009999999999" y="912.5250000000001" width="289.44399999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="583.223" y="930.9750000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;aspect_id_emb: Learned Parameter [7, 64</text>
+</g>
+<g class="node" data-id="ADD_ID" data-label="ADD_ID" data-shape="rectangle">
+  <rect x="794.4699999999998" y="855.6250000000001" width="87.892" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="838.4159999999998" y="874.0750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ADD_ID</text>
+</g>
+<g class="node" data-id="MHA" data-label="MultiheadAttention(d=64, heads=4)" data-shape="rectangle">
+  <rect x="930.3619999999999" y="848.5125" width="243.50199999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1052.1129999999998" y="866.9625000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MultiheadAttention(d=64, heads=4)</text>
+</g>
+<g class="node" data-id="RES_NORM" data-label="Residual + LayerNorm(64)" data-shape="rectangle">
+  <rect x="1221.8639999999998" y="855.6250000000001" width="196.078" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1319.9029999999998" y="874.0750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Residual + LayerNorm(64)</text>
+</g>
+<g class="node" data-id="ASP_MEAN" data-label="&quot;Mean Pool across 7 Aspects [B, 64" data-shape="rectangle">
+  <rect x="1465.9419999999998" y="855.6250000000001" width="248.689" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1590.2864999999997" y="874.0750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Mean Pool across 7 Aspects [B, 64</text>
+</g>
+<g class="node" data-id="ASP_POOL" data-label="aspect_pool: Linear(64, 64) -&gt; LayerNorm(64) -&gt; GELU()" data-shape="rectangle">
+  <rect x="1762.6309999999999" y="868.9625000000001" width="366.50800000000004" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1945.8849999999998" y="887.4125000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">aspect_pool: Linear(64, 64) -&gt; LayerNorm(64) -&gt; GELU()</text>
+</g>
+<g class="node" data-id="H_COMB" data-label="&quot;Concat [h_emb(32), h_bias(1), price_proj(16), asp_pooled(64)" data-shape="rectangle">
+  <rect x="2205.1389999999997" y="1057.4250000000002" width="391.7019999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2400.99" y="1075.8750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [h_emb(32), h_bias(1), price_proj(16), asp_pooled(64)</text>
+</g>
+<g class="node" data-id="H_MLP" data-label="hotel_mlp: Linear(113, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="2644.8409999999994" y="1057.4250000000002" width="415.414" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2852.5479999999993" y="1075.8750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hotel_mlp: Linear(113, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="H_REP" data-label="&quot;h_rep [B, 64" data-shape="rectangle">
+  <rect x="3108.2549999999997" y="1057.4250000000002" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3166.2799999999997" y="1075.8750000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;h_rep [B, 64</text>
+</g>
+<g class="node" data-id="U_HIST_MLP" data-label="&quot;user_hist_mlp: Linear(9, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64) [B, 10, 64" data-shape="rectangle">
+  <rect x="438.5009999999999" y="1181.6875" width="491.7369999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="684.3694999999999" y="1200.1375" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;user_hist_mlp: Linear(9, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64) [B, 10, 64</text>
+</g>
+<g class="node" data-id="U_QUERY" data-label="&quot;user_query: Learned Parameter [64" data-shape="rectangle">
+  <rect x="438.5009999999999" y="1249.9500000000003" width="259.063" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="568.0324999999999" y="1268.4000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;user_query: Learned Parameter [64</text>
+</g>
+<g class="node" data-id="ATTN_SCORES" data-label="ATTN_SCORES" data-shape="rectangle">
+  <rect x="978.2379999999998" y="1196.4125" width="138.27999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1047.3779999999997" y="1214.8625" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ATTN_SCORES</text>
+</g>
+<g class="node" data-id="U_ATTN_W" data-label="&quot;Softmax Attention Weights [B, 10" data-shape="rectangle">
+  <rect x="1164.5179999999998" y="1205.275" width="223.49499999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1276.2654999999997" y="1223.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Softmax Attention Weights [B, 10</text>
+</g>
+<g class="node" data-id="U_AGG" data-label="&quot;Weighted Sum: agg_hist [B, 64" data-shape="rectangle">
+  <rect x="1436.0129999999997" y="1189.05" width="217.56699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1544.7964999999997" y="1207.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Weighted Sum: agg_hist [B, 64</text>
+</g>
+<g class="node" data-id="COLD_DROP" data-label="Simulate Cold-Start (50% Dropout during training)" data-shape="rectangle">
+  <rect x="1701.5799999999997" y="1196.4125" width="322.04799999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1862.6039999999996" y="1214.8625" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Simulate Cold-Start (50% Dropout during training)</text>
+</g>
+<g class="node" data-id="U_FINAL" data-label="&quot;u_rep = persona + agg_hist [B, 64" data-shape="rectangle">
+  <rect x="2071.6279999999997" y="1181.6875" width="240.53799999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2191.8969999999995" y="1200.1375" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;u_rep = persona + agg_hist [B, 64</text>
+</g>
+<g class="node" data-id="KAN_RESCALE" data-label="&quot;Rescale inputs [1, 5" data-shape="rectangle">
+  <rect x="2364.1659999999997" y="1205.275" width="153.841" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2441.0865" y="1223.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Rescale inputs [1, 5</text>
+</g>
+<g class="node" data-id="KAN_BASE" data-label="&quot;Base Path: SiLU(x) @ base_weight [B, 16" data-shape="rectangle">
+  <rect x="2566.0069999999996" y="1249.9500000000003" width="273.14199999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2702.5779999999995" y="1268.4000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Base Path: SiLU(x) @ base_weight [B, 16</text>
+</g>
+<g class="node" data-id="KAN_SPLINE" data-label="&quot;Spline Path: 8 Gaussian RBFs over [-1, 1" data-shape="rectangle">
+  <rect x="2567.4889999999996" y="1181.6875" width="270.178" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2702.5779999999995" y="1200.1375" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Spline Path: 8 Gaussian RBFs over [-1, 1</text>
+</g>
+<g class="node" data-id="K_REP" data-label="&quot;k_rep = base_out + spline_out [B, 16" data-shape="rectangle">
+  <rect x="2887.1489999999994" y="1205.275" width="250.91199999999992" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3012.6049999999996" y="1223.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;k_rep = base_out + spline_out [B, 16</text>
+</g>
+<g class="node" data-id="V_U" data-label="u_field: Linear(64, 16)" data-shape="rectangle">
+  <rect x="73.48200000000003" y="192.89999999999998" width="163.474" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="211.34999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">u_field: Linear(64, 16)</text>
+</g>
+<g class="node" data-id="V_H" data-label="h_field: Linear(64, 16)" data-shape="rectangle">
+  <rect x="73.48200000000003" y="265.35" width="163.474" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="283.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">h_field: Linear(64, 16)</text>
+</g>
+<g class="node" data-id="V_CF" data-label="cf_field: Linear(64, 16)" data-shape="rectangle">
+  <rect x="72" y="322.7" width="166.43800000000005" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="341.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">cf_field: Linear(64, 16)</text>
+</g>
+<g class="node" data-id="V_T" data-label="t_field: Linear(64, 16)" data-shape="rectangle">
+  <rect x="75.70500000000001" y="380.70000000000005" width="159.02800000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="399.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">t_field: Linear(64, 16)</text>
+</g>
+<g class="node" data-id="V_K" data-label="k_field: Linear(16, 16)" data-shape="rectangle">
+  <rect x="75.70500000000001" y="452.5" width="159.02800000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="470.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">k_field: Linear(16, 16)</text>
+</g>
+<g class="node" data-id="V_S" data-label="s_field: Linear(64, 16)" data-shape="rectangle">
+  <rect x="73.48200000000003" y="136" width="163.474" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="155.21900000000002" y="154.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">s_field: Linear(64, 16)</text>
+</g>
+<g class="node" data-id="STACK_F" data-label="&quot;Stack 6 Field Vectors: V in R^[B, 6, 16" data-shape="rectangle">
+  <rect x="286.43800000000005" y="290.25" width="256.8399999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="414.858" y="308.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Stack 6 Field Vectors: V in R^[B, 6, 16</text>
+</g>
+<g class="node" data-id="PFM_CALC" data-label="PFM Formula: 0.5 * ( (sum V)^2 - sum(V^2) )" data-shape="rectangle">
+  <rect x="591.278" y="290.25" width="288.703" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="735.6295" y="308.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">PFM Formula: 0.5 * ( (sum V)^2 - sum(V^2) )</text>
+</g>
+<g class="node" data-id="PFM_OUT" data-label="&quot;pfm_out [B, 16" data-shape="rectangle">
+  <rect x="927.981" y="290.25" width="120.49600000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="988.229" y="308.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;pfm_out [B, 16</text>
+</g>
+<g class="node" data-id="FUSE_CAT" data-label="&quot;Concat [16 + 1 + 64*5 = 337" data-shape="rectangle">
+  <rect x="1148.4769999999999" y="615.4" width="193.85500000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1245.4044999999999" y="633.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Concat [16 + 1 + 64*5 = 337</text>
+</g>
+<g class="node" data-id="FUSE_MLP" data-label="fusion MLP:
+Linear(337, 128) -&gt; LayerNorm(128) -&gt; GELU()
+Linear(128, 64) -&gt; LayerNorm(64)" data-shape="rectangle">
+  <rect x="1390.3319999999999" y="593.225" width="302.041" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1541.3525" y="628.575" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1541.3525" dy="-12.350000000000001">fusion MLP:</tspan><tspan x="1541.3525" dy="16.900000000000002">Linear(337, 128) -&gt; LayerNorm(128) -&gt; GELU()</tspan><tspan x="1541.3525" dy="16.900000000000002">Linear(128, 64) -&gt; LayerNorm(64)</tspan></text>
+</g>
+<g class="node" data-id="FUSED" data-label="&quot;fused representation [B, 64" data-shape="rectangle">
+  <rect x="1740.3729999999998" y="615.4" width="202.74699999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1841.7464999999997" y="633.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;fused representation [B, 64</text>
+</g>
+<g class="node" data-id="PROBS_5" data-label="&quot;probs_5 [B, 5" data-shape="rectangle">
+  <rect x="1804.7089999999996" y="1816.3000000000002" width="123.46" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1866.4389999999996" y="1834.7500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;probs_5 [B, 5</text>
+</g>
+<g class="node" data-id="H_GATE_MLP" data-label="hurdle_gate: Linear(64, 32) -&gt; GELU -&gt; Linear(32, 1)" data-shape="rectangle">
+  <rect x="1009.232" y="1448.24375" width="337.6089999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1178.0365" y="1466.6937500000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hurdle_gate: Linear(64, 32) -&gt; GELU -&gt; Linear(32, 1)</text>
+</g>
+<g class="node" data-id="H_LOGIT" data-label="hurdle_logit in R^B" data-shape="rectangle">
+  <rect x="1394.841" y="1451.8" width="151.618" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1470.6499999999999" y="1470.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">hurdle_logit in R^B</text>
+</g>
+<g class="node" data-id="P_LOW" data-label="p_low = sigmoid(hurdle_logit) = P(rating &lt;= 2.0)" data-shape="rectangle">
+  <rect x="1594.4589999999998" y="1441.13125" width="308.7099999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1748.8139999999999" y="1459.58125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">p_low = sigmoid(hurdle_logit) = P(rating &lt;= 2.0)</text>
+</g>
+<g class="node" data-id="R_Q_PROJ" data-label="rating_query_proj: Linear(64, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64)" data-shape="rectangle">
+  <rect x="72" y="1690.275" width="470.24799999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="307.12399999999997" y="1708.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">rating_query_proj: Linear(64, 64) -&gt; LayerNorm -&gt; GELU -&gt; Linear(64, 64)</text>
+</g>
+<g class="node" data-id="Z_VEC" data-label="&quot;Normalized Query z in R^[B, 64" data-shape="rectangle">
+  <rect x="590.2479999999999" y="1718.725" width="224.97699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="702.7364999999999" y="1737.175" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Normalized Query z in R^[B, 64</text>
+</g>
+<g class="node" data-id="STARS" data-label="&quot;Star Values [1.0, 2.0, 3.0, 4.0, 5.0" data-shape="rectangle">
+  <rect x="72" y="1763.3999999999999" width="225.71799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="184.85899999999998" y="1781.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;Star Values [1.0, 2.0, 3.0, 4.0, 5.0</text>
+</g>
+<g class="node" data-id="LIFT_STARS" data-label="LIFT_STARS" data-shape="rectangle">
+  <rect x="691.7649999999999" y="1653.6" width="123.45999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="753.4949999999999" y="1672.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LIFT_STARS</text>
+</g>
+<g class="node" data-id="COS_SIM" data-label="Cosine Logits = (z @ A.t()) / temperature (tau)" data-shape="rectangle">
+  <rect x="863.2249999999999" y="1690.275" width="291.667" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1009.0584999999999" y="1708.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Cosine Logits = (z @ A.t()) / temperature (tau)</text>
+</g>
+<g class="node" data-id="SOFTMAX_SPLIT" data-label="&quot;Sub-group Softmax:
+Low group: Softmax(logits[:, 0:2" data-shape="rectangle">
+  <rect x="1202.8919999999998" y="1653.6" width="220.53099999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1313.1574999999998" y="1680.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1313.1574999999998" dy="-3.9000000000000012">&quot;Sub-group Softmax:</tspan><tspan x="1313.1574999999998" dy="16.900000000000002">Low group: Softmax(logits[:, 0:2</tspan></text>
+</g>
+<g class="node" data-id="P_MED" data-label="Discrete Median (MAE-Optimal):
+argmax(cumsum(probs_5) &gt;= 0.5) + 1.0" data-shape="rectangle">
+  <rect x="1499.4229999999998" y="1653.6" width="261.28599999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1630.0659999999998" y="1680.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1630.0659999999998" dy="-3.9000000000000012">Discrete Median (MAE-Optimal):</tspan><tspan x="1630.0659999999998" dy="16.900000000000002">argmax(cumsum(probs_5) &gt;= 0.5) + 1.0</tspan></text>
+</g>
+<g class="node" data-id="P_EV" data-label="Expected Value (RMSE-Optimal):
+sum(stars * probs_5)" data-shape="rectangle">
+  <rect x="1499.4229999999998" y="1718.725" width="230.1639999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1614.5049999999997" y="1745.625" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1614.5049999999997" dy="-3.9000000000000012">Expected Value (RMSE-Optimal):</tspan><tspan x="1614.5049999999997" dy="16.900000000000002">sum(stars * probs_5)</tspan></text>
+</g>
+<g class="node" data-id="ASP_CLS" data-label="aspect_classifier: Linear(64, 32) -&gt; GELU -&gt; Linear(32, 35)" data-shape="rectangle">
+  <rect x="1976.1689999999999" y="1441.13125" width="380.58699999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2166.4624999999996" y="1459.58125" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">aspect_classifier: Linear(64, 32) -&gt; GELU -&gt; Linear(32, 35)</text>
+</g>
+<g class="node" data-id="ASP_LOGITS" data-label="&quot;aspect_logits [B, 7, 5" data-shape="rectangle">
+  <rect x="2404.756" y="1448.24375" width="164.21500000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2486.8635" y="1466.6937500000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;aspect_logits [B, 7, 5</text>
+</g>
+<g class="node" data-id="NLL" data-label="&quot;NLL Loss: -log(probs_5[y_true" data-shape="rectangle">
+  <rect x="2699.5169999999994" y="1653.6" width="228.68199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2813.8579999999993" y="1672.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&quot;NLL Loss: -log(probs_5[y_true</text>
+</g>
+<g class="node" data-id="RPS" data-label="Ranked Probability Score (RPS):
+0.25 * sum((CDF_pred - CDF_true)^2)" data-shape="rectangle">
+  <rect x="2683.5854999999997" y="1718.725" width="260.54499999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2813.8579999999997" y="1745.625" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2813.8579999999997" dy="-3.9000000000000012">Ranked Probability Score (RPS):</tspan><tspan x="2813.8579999999997" dy="16.900000000000002">0.25 * sum((CDF_pred - CDF_true)^2)</tspan></text>
+</g>
+<g class="node" data-id="GATE_BCE" data-label="Hurdle BCE Loss: BCE(hurdle_logit, y &lt;= 2.0)" data-shape="rectangle">
+  <rect x="2662.4669999999996" y="1816.3000000000002" width="302.78199999999987" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2813.8579999999997" y="1834.7500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hurdle BCE Loss: BCE(hurdle_logit, y &lt;= 2.0)</text>
+</g>
+<g class="node" data-id="ASP_CE" data-label="Masked Aspect Cross-Entropy: sum(valid * CE) / sum(valid)" data-shape="rectangle">
+  <rect x="2620.9709999999995" y="1596.7" width="385.77399999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2813.8579999999997" y="1615.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Masked Aspect Cross-Entropy: sum(valid * CE) / sum(valid)</text>
+</g>
+<g class="node" data-id="TOTAL_LOSS" data-label="Total Loss = NLL + RPS + 0.5 * GATE_BCE + 0.3 * ASP_CE" data-shape="rectangle">
+  <rect x="3054.7449999999994" y="1690.275" width="386.515" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3248.0024999999996" y="1708.7250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Total Loss = NLL + RPS + 0.5 * GATE_BCE + 0.3 * ASP_CE</text>
+</g>
+</svg>

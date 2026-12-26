@@ -1,0 +1,23 @@
+{
+  "total_samples": 246399,
+  "train_samples": 197119,
+  "val_samples": 24640,
+  "test_samples": 24640,
+  "random_seed": 42,
+  "unique_users_total": 148467,
+  "unique_hotels_total": 1850,
+  "train_users": 122461,
+  "train_hotels": 1850,
+  "test_users": 17584,
+  "test_hotels": 1821,
+  "missing_counts": {
+    "overall_rating": 0,
+    "value_rating": 75535,
+    "rooms_rating": 54735,
+    "location_rating": 119032,
+    "cleanliness_rating": 58389,
+    "front_desk_rating": 118923,
+    "service_rating": 58124,
+    "business_rating": 160546
+  }
+}
